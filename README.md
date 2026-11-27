@@ -37,7 +37,25 @@ ai-pose-studio/
 │   │   └── portrait-zh.json
 │   └── scripts/
 │       └── studio_cli.py            # 检索、拼图合成与多通道 CDN 缓存 CLI
+├── suzhiyi-workbench/               # 苏织意｜AI服装创作工作台 v3.6 (Antigravity 右侧栏插件)
+│   ├── install.py                   # 跨电脑一键安装/更新脚本 (Windows / macOS / Linux)
+│   ├── 一键安装工作台.bat            # Windows 双击安装入口
+│   ├── bin/server.py                # MCP App + 本地高并发暗房生图与数据服务
+│   └── sidecars/workbench/          # 杂志看片选款台 · 2.5x微距镜 · 发行总账 UI
 ```
+
+---
+
+## 🎨 安装「苏织意｜AI服装创作工作台」（跨电脑一键同步）
+
+在任意新电脑克隆或拉取本仓库后，执行一行命令即可将工作台安装到 Antigravity 并自动绑定本机 6,436 款资产库：
+
+```bash
+git pull   # 若首次使用先执行: git clone https://github.com/ArcueidA/ai-pose-studio.git && cd ai-pose-studio
+python suzhiyi-workbench/install.py
+```
+
+> 生图 API Key 仅保存在本机 `~/.gemini/config/suzhiyi-workbench.local.json`（或打开工作台后点击右上角徽章一键粘贴），不会上传至 Git。详见 `suzhiyi-workbench/README.md`。
 
 ---
 

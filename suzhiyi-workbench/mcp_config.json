@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "workbench": {
+      "command": "python",
+      "args": ["${PLUGIN_ROOT}/bin/server.py"]
+    }
+  }
+}

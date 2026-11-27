@@ -1,0 +1,12 @@
+{
+  "name": "suzhiyi-workbench",
+  "displayName": "苏织意｜AI服装创作工作台",
+  "description": "苏织意 AI 服装实景导演一站式创作工作台：可视化三图点菜（人物脸模+5视角3D白模+平铺原衣）、gpt-image-2.6 三图同垫锁版与暖米微距 2K 合成、25+ 篇小红书后台数据看板与双端热点雷达、一键自动发布与 AI 声明校验。",
+  "version": "3.6.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开苏织意 AI 服装创作工作台",
+    "在工作台中同步最新小红书数据看板与双端热点雷达",
+    "用 WIN-0211 哑光黑长款皮风衣跑一套 gpt-image-2.6 微距2K笔记"
+  ]
+}

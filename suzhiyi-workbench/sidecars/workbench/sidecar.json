@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "苏织意｜AI服装工作台",
+  "description": "苏织意 AI 服装实景导演一站式创作工作台：可视化三图点菜（人物脸模+5视角3D白模+平铺原衣）、gpt-image-2.6 三图锁版与暖米微距 2K 合成、25+ 篇小红书数据看板与双端热点雷达、一键自动发布与 AI 声明校验。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": true
+  },
+  "ui_config": {
+    "display_name": "苏织意｜AI服装工作台",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "苏织意工作台"
+      }
+    ]
+  }
+}

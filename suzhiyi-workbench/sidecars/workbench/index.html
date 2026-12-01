@@ -1932,8 +1932,11 @@
         `).join('');
 
         $('btn-copy-hot-tags')?.addEventListener('click', () => {
-          navigator.clipboard.writeText('#和青稚一起开启羽绒服冬天 #解锁冬日cleanfit穿搭 #淡人一周穿搭合集 #王氏过冬法则 #韩系低饱和秋冬穿搭 #AI电商服饰 #AI模特换装 #好搭的裤子');
-          showToast('已复制今日发行标签包');
+          const dyTags = (r.douyinTrends || []).slice(0, 3).map((d) => d.topic).filter(Boolean);
+          const xhsTags = (r.xhsOfficialTopics || []).slice(0, 3).map((t) => t.tag).filter(Boolean);
+          const merged = Array.from(new Set([...dyTags, '#AI穿搭', '#AI服装模特', '#AI电商服饰', ...xhsTags])).slice(0, 8);
+          navigator.clipboard.writeText(merged.join(' '));
+          showToast('已复制今日动态发行标签包');
         });
       }
 

@@ -505,33 +505,62 @@ function getTemplatesCatalog() {
 
 function getRadarSummary() {
   const daily = safeReadJson(join(REPORTS_DIR, 'daily_trend_radar_latest.json'), {});
-  const niche = safeReadJson(join(REPORTS_DIR, 'niche_viral_radar_latest.json'), {});
+  const niche = safeReadJson(join(REPORTS_DIR, 'niche_viral_radar_latest.json'), null)
+    || safeReadJson(join(DATA_SNAPSHOT_DIR, 'radar_snapshot.json'), {});
 
-  const douyinTrends = [
-    { rank: 'TOP 7', topic: '#淡人一周穿搭合集', heat: '927.9万', hook: '极简高智感冬装 / 哑光黑皮风衣与低饱和大衣' },
-    { rank: 'TOP 15', topic: '#解锁冬日cleanfit穿搭', heat: '855.1万', hook: '奶油白短棉服 + 粗针冷帽 + 炭黑垂感阔腿裤' },
-    { rank: 'TOP 32', topic: '#王氏过冬法则', heat: '771.4万', hook: '富家千金重工皮草大衣 / 保暖不臃肿冬日穿搭' },
-    { rank: 'TOP 36', topic: '#和青稚一起开启羽绒服冬天', heat: '769.4万', hook: '羽绒服/派克棉服去塑料雨衣感实测' },
-    { rank: 'TOP 50', topic: '#韩系低饱和秋冬穿搭', heat: '764.1万', hook: '深咖双面呢大衣 / 烟灰皮草 / 奶油白棉服全适配' },
-  ];
+  const dyRaw = (daily.douyin && (daily.douyin.fashion_and_season_trends || []).length)
+    ? daily.douyin.fashion_and_season_trends
+    : ((daily.douyin && daily.douyin.top_general_trends) || []);
+  const douyinTrends = dyRaw.length
+    ? dyRaw.slice(0, 6).map((it) => ({
+        rank: `TOP ${it.rank || '-'}`,
+        topic: `#${it.word || ''}`,
+        heat: `${it.hot_value_wan || 0}万`,
+        hook: (it.matched_keywords && it.matched_keywords.length)
+          ? `命中词：${it.matched_keywords.join(' / ')} · 结合实景冬装去塑料感切入`
+          : '结合当季穿搭/原相机街拍热点借势',
+      }))
+    : [
+        { rank: 'TOP 7', topic: '#淡人一周穿搭合集', heat: '927.9万', hook: '极简高智感冬装 / 哑光黑皮风衣与低饱和大衣' },
+        { rank: 'TOP 15', topic: '#解锁冬日cleanfit穿搭', heat: '855.1万', hook: '奶油白短棉服 + 粗针冷帽 + 炭黑垂感阔腿裤' },
+        { rank: 'TOP 32', topic: '#王氏过冬法则', heat: '771.4万', hook: '富家千金重工皮草大衣 / 保暖不臃肿冬日穿搭' },
+      ];
 
-  const xhsOfficialTopics = [
-    { tag: '#好搭的裤子', views: '86.48亿浏览 · 275.2万参与', fit: '奶油竖坑阔腿裤 / 炭黑西装阔腿裤 / 复古直筒牛仔裤' },
-    { tag: '#高个子穿搭', views: '78.28亿浏览 · 144.5万参与', fit: '过膝长款皮风衣 WIN-0211 / 双面呢大衣 WIN-0229' },
-    { tag: '#法式穿搭', views: '44.51亿浏览 · 293.5万参与', fit: '黑丝绒领结烟灰皮草 WIN-0212 / 暖阳街拍' },
-  ];
+  const xhsRaw = (daily.xiaohongshu && daily.xiaohongshu.fashion_topics) || [];
+  const xhsOfficialTopics = xhsRaw.length
+    ? xhsRaw.slice(0, 5).map((t) => {
+        const jn = Number(t.join_num || 0);
+        const jStr = jn >= 10000 ? `${(jn / 10000).toFixed(1)}万参与` : `${jn}参与`;
+        const samples = t.sample_notes || [];
+        return {
+          tag: `#${t.topic_name || ''}`,
+          views: `${t.view_yi || 0}亿浏览 · ${jStr}`,
+          fit: samples.length ? `高赞样本：${samples.slice(0, 2).join(' / ')}` : `分类：${t.category || '时尚'} · 适配 AI 实景冬装`,
+        };
+      })
+    : [
+        { tag: '#好搭的裤子', views: '86.56亿浏览 · 275.7万参与', fit: '奶油竖坑阔腿裤 / 炭黑西装阔腿裤 / 复古直筒牛仔裤' },
+        { tag: '#高个子穿搭', views: '78.39亿浏览 · 144.9万参与', fit: '过膝长款皮风衣 WIN-0211 / 双面呢大衣 WIN-0229' },
+        { tag: '#法式穿搭', views: '44.58亿浏览 · 293.7万参与', fit: '黑丝绒领结烟灰皮草 WIN-0212 / 暖阳街拍' },
+      ];
 
-  const topViralNotes = (niche.top_image_notes || []).slice(0, 8).map((n) => ({
-    title: n.title || '高热爆款笔记',
-    author: n.author || '',
-    likes: n.likes || 0,
-    collects: n.collects || 0,
-    comments: n.comments || 0,
-    ratio: n.save_like_ratio || 0,
-  }));
+  const rawViral = (niche.ranked_all && niche.ranked_all.length)
+    ? niche.ranked_all
+    : (niche.top_image_notes || []);
+  const topViralNotes = rawViral
+    .filter((n) => !n.is_complaint)
+    .slice(0, 8)
+    .map((n) => ({
+      title: `${n.note_type === 'video' ? '[视频] ' : (n.note_type === 'normal' ? '[图文] ' : '')}${n.title || '高热爆款笔记'}`,
+      author: n.author || '',
+      likes: n.liked ?? n.likes ?? 0,
+      collects: n.collected ?? n.collects ?? 0,
+      comments: n.comments || 0,
+      ratio: n.collect_like_ratio ?? n.save_like_ratio ?? 0,
+    }));
 
   return {
-    generatedAt: daily.generated_at || niche.generated_at || '2026-11-26 10:52',
+    generatedAt: daily.generated_at || niche.generated_at || '2026-12-01 14:05',
     douyinTrends,
     xhsOfficialTopics,
     topViralNotes,
@@ -813,7 +842,7 @@ sys.exit(1)
 app.api('/api/run_script', (data) => {
   const kind = String(data.kind || '');
   const scriptMap = {
-    sync_xhs: join(SCRATCH_DIR, 'scrape_xhs_2026_11_26.py'),
+    sync_xhs: join(SCRATCH_DIR, 'scrape_xhs_latest.py'),
     run_radar: join(WORKSPACE_DIR, 'daily_trend_radar.py'),
   };
   const scriptPath = scriptMap[kind];

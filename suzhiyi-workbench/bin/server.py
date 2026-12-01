@@ -402,12 +402,44 @@ SCENE_PRESETS = [
 
 FEATURED_COSTUME_NOTES = {
     "WIN-0188": {
-        "badge": "🔥 待拍王牌 (推荐第25篇)",
+        "badge": "🔥 待拍王牌 (推荐下期)",
         "noteTitle": "AI毛绒配牛仔像假图？先改这3处",
         "fabricAnchor": "香槟奶杏短款长毛绒皮草夹克（底绒蓬松毛尖分明零塑料结块）+ 复古水洗斜纹阔腿牛仔长裤（自然猫须砂洗颗粒零蓝纸感）",
         "structureAnchor": "黑色竖罗纹高领毛衣内搭 + 深咖金方扣皮带 + 复古水洗高腰阔腿牛仔长裤 + 焦糖棕翻毛麂皮厚底靴",
         "negativeAnchor": "避免毛簇粘连塑料反光、避免牛仔裤像蓝纸筒、避免影棚假逆光金边",
+        "priority": 105,
+    },
+    "WIN-0184": {
+        "badge": "🔥 待拍王牌 (哑光皮裤对决)",
+        "noteTitle": "AI皮裤变黑垃圾袋？先锁这3处",
+        "fabricAnchor": "哑光头层软羊皮黑色直筒皮长裤（细腻皮革纹理与膝弯自然折痕暗部阴影，零廉价PU漆皮反光）+ 象牙白粗针羊毛毛衣",
+        "structureAnchor": "象牙白柔软针织毛衣 + 黑色直筒真皮长裤 + 银色细项链 + 黑色软皮腋下包 + 黑色哑光短靴",
+        "negativeAnchor": "避免漆皮塑料反光、避免裤管糊成死黑柱子、避免漏掉银色项链与皮包",
         "priority": 103,
+    },
+    "AUT-0070": {
+        "badge": "🔥 待拍王牌 (学院风去影楼感)",
+        "noteTitle": "AI针织百褶裙像影楼假图？先改这3处",
+        "fabricAnchor": "藏青色麻花粗针织开衫配哑光丝缎蝴蝶结 + 红黑苏格兰格纹百褶短裙，针织线圈凹凸与格纹折痕暗部阴影自然，零塑料反光",
+        "structureAnchor": "领口深蓝丝缎大蝴蝶结 + 金色复古浮雕纽扣 + 红黑格纹百褶短裙 + 半透黑丝与黑色金属扣中筒骑士短靴",
+        "negativeAnchor": "避免影楼假逆光金边、避免塑料丝光、避免漏掉领口蝴蝶结或金扣",
+        "priority": 102,
+    },
+    "WIN-0198": {
+        "badge": "🏆 第27篇爆款 (10.50% CTR / 88观看)",
+        "noteTitle": "手搓了一个AI女装工作台！3图锁死原衣",
+        "fabricAnchor": "金棕环保短毛绒皮草夹克（底绒层次分明、毛尖绒感自然零塑料结块）+ 奶油白粗针高领毛衣 + 炭黑垂感阔腿牛仔裤",
+        "structureAnchor": "短款金棕环保皮草夹克 + 奶油白高领针织内搭 + 黑色阔腿牛仔裤 + 焦糖棕翻毛麂皮月牙包",
+        "negativeAnchor": "避免毛绒发油结块、避免漏掉焦糖麂皮月牙包、避免影棚假补光",
+        "priority": 101,
+    },
+    "WIN-0208": {
+        "badge": "✅ 第25篇已发 (4.40% CTR)",
+        "noteTitle": "AI麂皮夹克变油亮PU？先锁这3处",
+        "fabricAnchor": "暖焦糖翻毛麂皮短款夹克（细腻短绒漫反射哑光质感，零油亮PU漆皮高光）+ 深灰针织内搭与利落下装",
+        "structureAnchor": "翻领拉链/金属扣位1:1还原 + 翻毛麂皮明线走线 + 同色系包袋与靴履搭配",
+        "negativeAnchor": "避免麂皮反油光变PU皮衣、避免五金件错位、避免平光死白",
+        "priority": 99,
     },
     "WIN-0196": {
         "badge": "✅ 第24篇已发 (6b08ecda)",
@@ -416,14 +448,6 @@ FEATURED_COSTUME_NOTES = {
         "structureAnchor": "奶白尖领衬衫内搭 + 领口高级灰立体丝罗缎大蝴蝶结 + 4颗复古浮雕金扣 + 黑色金方扣细皮带收腰 + 奶油白重磅羊毛A字伞裙 + 左肩黑色金扣豆腐包 + 奶白堆堆袜配黑色金马衔扣乐福鞋",
         "negativeAnchor": "避免荧光红塑料死光、避免影棚假逆光金边、避免漏掉灰色领口蝴蝶结与金扣豆腐包",
         "priority": 98,
-    },
-    "AUT-0070": {
-        "badge": "🔥 待拍王牌 (推荐第24篇)",
-        "noteTitle": "AI针织百褶裙像影楼假图？先改这3处",
-        "fabricAnchor": "藏青色麻花粗针织开衫配哑光丝缎蝴蝶结 + 红黑苏格兰格纹百褶短裙，针织线圈凹凸与格纹折痕暗部阴影自然，零塑料反光",
-        "structureAnchor": "领口深蓝丝缎大蝴蝶结 + 金色复古浮雕纽扣 + 红黑格纹百褶短裙 + 半透黑丝与黑色金属扣中筒骑士短靴",
-        "negativeAnchor": "避免影楼假逆光金边、避免塑料丝光、避免漏掉领口蝴蝶结或金扣",
-        "priority": 100,
     },
     "WIN-0211": {
         "badge": "✅ 第23篇已发 (6b07fd53)",
@@ -1199,34 +1223,94 @@ def get_templates_catalog():
 
 
 def get_radar_summary():
+    daily = safe_read_json(REPORTS_DIR / "daily_trend_radar_latest.json", None) or {}
     niche = safe_read_json(REPORTS_DIR / "niche_viral_radar_latest.json", None)
     if not niche:
         niche = safe_read_json(DATA_SNAPSHOT_DIR / "radar_snapshot.json", {}) or {}
+
+    fallback_douyin = [
+        {"rank": "TOP 7", "topic": "#淡人一周穿搭合集", "heat": "927.9万", "hook": "极简高智感冬装 / 哑光黑皮风衣与低饱和大衣"},
+        {"rank": "TOP 15", "topic": "#解锁冬日cleanfit穿搭", "heat": "855.1万", "hook": "奶油白短棉服 + 粗针冷帽 + 炭黑垂感阔腿裤"},
+        {"rank": "TOP 32", "topic": "#王氏过冬法则", "heat": "771.4万", "hook": "富家千金重工皮草大衣 / 保暖不臃肿冬日穿搭"},
+        {"rank": "TOP 36", "topic": "#和青稚一起开启羽绒服冬天", "heat": "769.4万", "hook": "羽绒服/派克棉服去塑料雨衣感实测"},
+        {"rank": "TOP 50", "topic": "#韩系低饱和秋冬穿搭", "heat": "764.1万", "hook": "深咖双面呢大衣 / 烟灰皮草 / 奶油白棉服全适配"},
+    ]
+    dy_raw = (daily.get("douyin") or {}).get("fashion_and_season_trends") or []
+    if not dy_raw:
+        dy_raw = (daily.get("douyin") or {}).get("top_general_trends") or []
+    if dy_raw:
+        douyin_trends = []
+        for it in dy_raw[:6]:
+            word = str(it.get("word") or "").strip()
+            if not word:
+                continue
+            kws = it.get("matched_keywords") or []
+            hook = f"命中词：{' / '.join(kws)} · 结合实景冬装去塑料感切入" if kws else "结合当季穿搭/原相机街拍热点借势"
+            douyin_trends.append({
+                "rank": f"TOP {it.get('rank') or '-'}",
+                "topic": f"#{word}",
+                "heat": f"{it.get('hot_value_wan') or 0}万",
+                "hook": hook,
+            })
+    else:
+        douyin_trends = fallback_douyin
+
+    fallback_xhs = [
+        {"tag": "#好搭的裤子", "views": "86.56亿浏览 · 275.7万参与", "fit": "奶油竖坑阔腿裤 / 炭黑西装阔腿裤 / 复古直筒牛仔裤"},
+        {"tag": "#高个子穿搭", "views": "78.39亿浏览 · 144.9万参与", "fit": "过膝长款皮风衣 WIN-0211 / 双面呢大衣 WIN-0229"},
+        {"tag": "#法式穿搭", "views": "44.58亿浏览 · 293.7万参与", "fit": "黑丝绒领结烟灰皮草 WIN-0212 / 暖阳街拍"},
+    ]
+    xhs_raw = (daily.get("xiaohongshu") or {}).get("fashion_topics") or []
+    if xhs_raw:
+        xhs_topics = []
+        for t in xhs_raw[:5]:
+            tname = str(t.get("topic_name") or "").strip()
+            if not tname:
+                continue
+            join_num = int(t.get("join_num") or 0)
+            join_str = f"{round(join_num / 10000.0, 1)}万参与" if join_num >= 10000 else f"{join_num}参与"
+            samples = t.get("sample_notes") or []
+            fit = f"高赞样本：{' / '.join(samples[:2])}" if samples else f"分类：{t.get('category') or '时尚'} · 适配 AI 实景冬装"
+            xhs_topics.append({
+                "tag": f"#{tname}",
+                "views": f"{t.get('view_yi') or 0}亿浏览 · {join_str}",
+                "fit": fit,
+            })
+    else:
+        xhs_topics = fallback_xhs
+
+    # Compatible with both niche_viral_radar.py (ranked_all / top_normals / top_videos) and legacy radar_snapshot.json (top_image_notes)
+    raw_viral = (
+        niche.get("ranked_all")
+        or ((niche.get("top_videos") or [])[:4] + (niche.get("top_normals") or [])[:4])
+        or niche.get("top_image_notes")
+        or []
+    )
+    top_viral_notes = []
+    for n in raw_viral:
+        if n.get("is_complaint"):
+            continue
+        likes_val = int(n.get("liked") if n.get("liked") is not None else (n.get("likes") or 0))
+        collects_val = int(n.get("collected") if n.get("collected") is not None else (n.get("collects") or 0))
+        ratio_val = n.get("collect_like_ratio") if n.get("collect_like_ratio") is not None else (n.get("save_like_ratio") or 0)
+        note_type = str(n.get("note_type") or "").strip()
+        prefix = "[视频] " if note_type == "video" else ("[图文] " if note_type == "normal" else "")
+        top_viral_notes.append({
+            "title": f"{prefix}{n.get('title') or '高热爆款笔记'}",
+            "author": n.get("author") or "",
+            "likes": likes_val,
+            "collects": collects_val,
+            "comments": int(n.get("comments") or 0),
+            "ratio": ratio_val,
+        })
+        if len(top_viral_notes) >= 8:
+            break
+
     return {
-        "generatedAt": niche.get("generated_at") or "2026-11-26 10:52",
-        "douyinTrends": [
-            {"rank": "TOP 7", "topic": "#淡人一周穿搭合集", "heat": "927.9万", "hook": "极简高智感冬装 / 哑光黑皮风衣与低饱和大衣"},
-            {"rank": "TOP 15", "topic": "#解锁冬日cleanfit穿搭", "heat": "855.1万", "hook": "奶油白短棉服 + 粗针冷帽 + 炭黑垂感阔腿裤"},
-            {"rank": "TOP 32", "topic": "#王氏过冬法则", "heat": "771.4万", "hook": "富家千金重工皮草大衣 / 保暖不臃肿冬日穿搭"},
-            {"rank": "TOP 36", "topic": "#和青稚一起开启羽绒服冬天", "heat": "769.4万", "hook": "羽绒服/派克棉服去塑料雨衣感实测"},
-            {"rank": "TOP 50", "topic": "#韩系低饱和秋冬穿搭", "heat": "764.1万", "hook": "深咖双面呢大衣 / 烟灰皮草 / 奶油白棉服全适配"},
-        ],
-        "xhsOfficialTopics": [
-            {"tag": "#好搭的裤子", "views": "86.48亿浏览 · 275.2万参与", "fit": "奶油竖坑阔腿裤 / 炭黑西装阔腿裤 / 复古直筒牛仔裤"},
-            {"tag": "#高个子穿搭", "views": "78.28亿浏览 · 144.5万参与", "fit": "过膝长款皮风衣 WIN-0211 / 双面呢大衣 WIN-0229"},
-            {"tag": "#法式穿搭", "views": "44.51亿浏览 · 293.5万参与", "fit": "黑丝绒领结烟灰皮草 WIN-0212 / 暖阳街拍"},
-        ],
-        "topViralNotes": [
-            {
-                "title": n.get("title") or "高热爆款笔记",
-                "author": n.get("author") or "",
-                "likes": n.get("likes") or 0,
-                "collects": n.get("collects") or 0,
-                "comments": n.get("comments") or 0,
-                "ratio": n.get("save_like_ratio") or 0,
-            }
-            for n in (niche.get("top_image_notes") or [])[:8]
-        ],
+        "generatedAt": daily.get("generated_at") or niche.get("generated_at") or "2026-12-01 14:05",
+        "douyinTrends": douyin_trends,
+        "xhsOfficialTopics": xhs_topics,
+        "topViralNotes": top_viral_notes,
     }
 
 

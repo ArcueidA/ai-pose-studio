@@ -1059,16 +1059,16 @@
     <section id="tab-radar" class="tab-pane">
       <div class="sec-head">
         <div>
-          <div class="sec-title">Trend Dispatch · 双端时尚风向电讯</div>
-          <div class="sec-sub">实时追踪抖音穿搭热榜、小红书亿级时尚话题与近 7 日高藏赞比同行爆款样刊</div>
+          <div class="sec-title">Competitor Viral Radar · 同行高赞爆款对标与模仿改编雷达</div>
+          <div class="sec-sub">按「最多点赞」实抓纯 C 端同行高赞视频与高藏图文，自动拆解爆款骨架并生成「苏苏」1:1 模仿/微创新方案</div>
         </div>
-        <button class="btn sm" id="btn-run-radar">↻ 刷新风向电讯</button>
+        <button class="btn sm" id="btn-run-radar">↻ 重新抓取同行高赞榜</button>
       </div>
       <div id="radar-status-bar" style="display:none; margin-bottom:12px; padding:9px 12px; border:1px solid var(--wb-brass-border); background:var(--wb-brass-bg); color:var(--wb-brass); font-weight:500;"></div>
-      <div class="ref-slots-grid" style="grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));">
-        <div class="lib-box"><div style="font-family:var(--wb-serif); font-weight:700; color:var(--wb-heading); padding-bottom:6px; margin-bottom:8px; border-bottom:1px solid var(--wb-rule-ink);">I · 抖音穿搭实时热搜</div><div id="radar-douyin"></div></div>
-        <div class="lib-box"><div style="font-family:var(--wb-serif); font-weight:700; color:var(--wb-heading); padding-bottom:6px; margin-bottom:8px; border-bottom:1px solid var(--wb-rule-ink);">II · 小红书官方高流量话题</div><div id="radar-xhs-topics"></div></div>
-        <div class="lib-box"><div style="font-family:var(--wb-serif); font-weight:700; color:var(--wb-heading); padding-bottom:6px; margin-bottom:8px; border-bottom:1px solid var(--wb-rule-ink);">III · 近 7 日高藏赞比样刊参考</div><div id="radar-viral-notes"></div></div>
+      <div class="ref-slots-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+        <div class="lib-box"><div style="font-family:var(--wb-serif); font-weight:700; color:var(--wb-heading); padding-bottom:6px; margin-bottom:8px; border-bottom:1px solid var(--wb-rule-ink);">I · 同行高赞/高播爆款作品榜</div><div id="radar-viral-notes"></div></div>
+        <div class="lib-box"><div style="font-family:var(--wb-serif); font-weight:700; color:var(--wb-heading); padding-bottom:6px; margin-bottom:8px; border-bottom:1px solid var(--wb-rule-ink);">II · 今日 Top 3 模仿与微创新方案</div><div id="radar-imitation-plans"></div></div>
+        <div class="lib-box"><div style="font-family:var(--wb-serif); font-weight:700; color:var(--wb-heading); padding-bottom:6px; margin-bottom:8px; border-bottom:1px solid var(--wb-rule-ink);">III · 辅助热词与亿级时尚标签池</div><div id="radar-xhs-topics"></div><div id="radar-douyin" style="margin-top:8px;"></div></div>
       </div>
     </section>
 
@@ -1928,15 +1928,29 @@
           <div style="padding:7px 2px; border-bottom:1px solid var(--wb-border); font-size:11px;">
             <div style="font-family:var(--wb-serif); font-weight:600; color:var(--wb-heading);">${i + 1}. ${n.title}</div>
             <div style="color:var(--wb-muted); font-size:10.5px; margin-top:2px; font-family:var(--wb-mono);">@${n.author} · 赞 <strong style="color:var(--wb-text);">${n.likes}</strong> / 藏 <strong style="color:var(--wb-green-text);">${n.collects}</strong> (藏赞比 ${n.ratio})</div>
+            ${n.hook ? `<div style="font-size:10.5px; color:var(--wb-brass); margin-top:2px;">可抄钩子：${n.hook}</div>` : ''}
           </div>
         `).join('');
 
+        if ($('radar-imitation-plans')) {
+          const plans = r.imitationPlans || [];
+          $('radar-imitation-plans').innerHTML = plans.length ? plans.map((p) => `
+            <div style="padding:8px 2px; border-bottom:1px solid var(--wb-border); font-size:11px;">
+              <div style="font-weight:700; color:var(--wb-heading);">方案 ${p.priority} · 《${p.newTitle}》</div>
+              <div style="font-size:10.5px; color:var(--wb-vermilion); margin-top:2px;">对标：@${p.benchAuthor}《${p.benchTitle}》(${p.benchStats})</div>
+              <div style="font-size:10.5px; color:var(--wb-muted); margin-top:3px;"><strong>模仿骨架：</strong>${p.keep}</div>
+              <div style="font-size:10.5px; color:var(--wb-text); margin-top:2px;"><strong>苏苏改编：</strong>${p.modify}</div>
+              <div style="font-size:10px; font-family:var(--wb-mono); color:var(--wb-brass); margin-top:2px;">资产：${p.assets}</div>
+            </div>
+          `).join('') : '<div style="font-size:11px; color:var(--wb-muted);">点击右上角抓取同行高赞榜即可自动生成对标模仿方案</div>';
+        }
+
         $('btn-copy-hot-tags')?.addEventListener('click', () => {
-          const dyTags = (r.douyinTrends || []).slice(0, 3).map((d) => d.topic).filter(Boolean);
+          const dyTags = (r.douyinTrends || []).slice(0, 2).map((d) => d.topic).filter(Boolean);
           const xhsTags = (r.xhsOfficialTopics || []).slice(0, 3).map((t) => t.tag).filter(Boolean);
-          const merged = Array.from(new Set([...dyTags, '#AI穿搭', '#AI服装模特', '#AI电商服饰', ...xhsTags])).slice(0, 8);
+          const merged = Array.from(new Set(['#冬日穿搭', '#AI穿搭', '#虚拟穿搭博主', '#卡点变装', ...dyTags, ...xhsTags])).slice(0, 8);
           navigator.clipboard.writeText(merged.join(' '));
-          showToast('已复制今日动态发行标签包');
+          showToast('已复制今日纯 C 端高流标签包');
         });
       }
 

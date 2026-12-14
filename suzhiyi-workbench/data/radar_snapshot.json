@@ -1,69 +1,3263 @@
 {
-  "generated_at": "2026-11-30 09:43:01",
-  "top_image_notes": [
+  "version": "2.0-competitor-imitation",
+  "generated_at": "2026-12-13 13:24:21",
+  "douyin": {
+    "source_url": "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
+    "total_fetched": 50,
+    "fashion_and_season_trends": [
+      {
+        "rank": 37,
+        "word": "韩系高级感出片穿搭",
+        "hot_value": 7726578,
+        "hot_value_wan": 772.7,
+        "relevance_score": 9,
+        "matched_keywords": [
+          "穿搭",
+          "出片"
+        ]
+      },
+      {
+        "rank": 9,
+        "word": "穿了和穿搭是两回事",
+        "hot_value": 9200696,
+        "hot_value_wan": 920.1,
+        "relevance_score": 5,
+        "matched_keywords": [
+          "穿搭"
+        ]
+      },
+      {
+        "rank": 20,
+        "word": "秋冬女生的年度风格穿搭",
+        "hot_value": 8816122,
+        "hot_value_wan": 881.6,
+        "relevance_score": 5,
+        "matched_keywords": [
+          "穿搭"
+        ]
+      },
+      {
+        "rank": 42,
+        "word": "韩系淡人美女感穿搭思路",
+        "hot_value": 7694959,
+        "hot_value_wan": 769.5,
+        "relevance_score": 5,
+        "matched_keywords": [
+          "穿搭"
+        ]
+      },
+      {
+        "rank": 48,
+        "word": "淡人的韩系松弛感穿搭",
+        "hot_value": 7677238,
+        "hot_value_wan": 767.7,
+        "relevance_score": 5,
+        "matched_keywords": [
+          "穿搭"
+        ]
+      }
+    ],
+    "top_general_trends": [
+      {
+        "rank": 1,
+        "word": "习近平赴美国出席G20峰会",
+        "hot_value": 12123080,
+        "hot_value_wan": 1212.3,
+        "relevance_score": 0,
+        "matched_keywords": []
+      },
+      {
+        "rank": 2,
+        "word": "盘点航展多国飞行队名场面",
+        "hot_value": 11897199,
+        "hot_value_wan": 1189.7,
+        "relevance_score": 0,
+        "matched_keywords": []
+      },
+      {
+        "rank": 3,
+        "word": "一批重大工程进度条持续刷新",
+        "hot_value": 11339320,
+        "hot_value_wan": 1133.9,
+        "relevance_score": 0,
+        "matched_keywords": []
+      },
+      {
+        "rank": 4,
+        "word": "吕德华英雄会S2冠军之争",
+        "hot_value": 11322454,
+        "hot_value_wan": 1132.2,
+        "relevance_score": 0,
+        "matched_keywords": []
+      },
+      {
+        "rank": 5,
+        "word": "12日至15日多省迎大暴雪",
+        "hot_value": 10666138,
+        "hot_value_wan": 1066.6,
+        "relevance_score": 0,
+        "matched_keywords": []
+      },
+      {
+        "rank": 6,
+        "word": "在中国航展看到了未来战争形态",
+        "hot_value": 10406721,
+        "hot_value_wan": 1040.7,
+        "relevance_score": 0,
+        "matched_keywords": []
+      },
+      {
+        "rank": 7,
+        "word": "双子座流星雨将迎来极大",
+        "hot_value": 9256031,
+        "hot_value_wan": 925.6,
+        "relevance_score": 0,
+        "matched_keywords": []
+      },
+      {
+        "rank": 8,
+        "word": "退役空军老兵在航展圆梦了",
+        "hot_value": 9209123,
+        "hot_value_wan": 920.9,
+        "relevance_score": 0,
+        "matched_keywords": []
+      },
+      {
+        "rank": 9,
+        "word": "穿了和穿搭是两回事",
+        "hot_value": 9200696,
+        "hot_value_wan": 920.1,
+        "relevance_score": 5,
+        "matched_keywords": [
+          "穿搭"
+        ]
+      },
+      {
+        "rank": 10,
+        "word": "骑士106:116不敌勇士",
+        "hot_value": 9198709,
+        "hot_value_wan": 919.9,
+        "relevance_score": 0,
+        "matched_keywords": []
+      }
+    ]
+  },
+  "xiaohongshu": {
+    "cdp_connected": true,
+    "fashion_topics": [
+      {
+        "category": "时尚",
+        "topic_name": "好搭的裤子",
+        "view_num": 8672369325,
+        "view_yi": 86.72,
+        "join_num": 2765592,
+        "sample_notes": [
+          "【裤子👖分享（上）】超好穿超平价！(11993赞)",
+          "裤子穿了5678天吧！(3834赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "高个子穿搭",
+        "view_num": 7862158819,
+        "view_yi": 78.62,
+        "join_num": 1455186,
+        "sample_notes": [
+          "#裤子分享#裤长110+穿上变腿精的拖地裤2️⃣(7730赞)",
+          "175高个子🛒甜酷辣妹半身裙合集｜显瘦遮肉(5683赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "法式穿搭",
+        "view_num": 4472253830,
+        "view_yi": 44.72,
+        "join_num": 2942315,
+        "sample_notes": [
+          "约会必看！法式风格燎汉高手(4978赞)",
+          "法式穿搭｜春天就是要穿格纹呀(3487赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "男生改造计划",
+        "view_num": 1292793681,
+        "view_yi": 12.93,
+        "join_num": 216845,
+        "sample_notes": [
+          "颜值如何呈火箭式飙升 | 男生必看！逆袭干货(70367赞)",
+          "小个子显高穿搭分享！160秒变180(31698赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "我的卫衣够潮",
+        "view_num": 893621053,
+        "view_yi": 8.94,
+        "join_num": 382971,
+        "sample_notes": [
+          "OOTD | 秋季卫衣来喽！🍂百搭显白橄榄绿(7050赞)",
+          "秋冬美式复古加绒卫衣⚾️小众百搭平价款(4439赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "无墨镜不出门",
+        "view_num": 574353385,
+        "view_yi": 5.74,
+        "join_num": 328126,
+        "sample_notes": [
+          "跟我一起走吗(3208赞)",
+          "分享我最爱的墨镜🕶️只要15💰(2367赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "平价西装推荐",
+        "view_num": 117358979,
+        "view_yi": 1.17,
+        "join_num": 19163,
+        "sample_notes": [
+          "属于秋天的颜色/百褶裙➕西装 奶茶色穿搭！(11338赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "色彩穿搭挑战",
+        "view_num": 55010753,
+        "view_yi": 0.55,
+        "join_num": 14547,
+        "sample_notes": [
+          "变成泫雅的3种方法(7798赞)",
+          "绝了❗️去迪士尼这么穿🤫｜超实用穿搭指南(4674赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "买不买试装间",
+        "view_num": 51648003,
+        "view_yi": 0.52,
+        "join_num": 9696,
+        "sample_notes": [
+          "穿搭分享-简约单品 时髦搭配 基础又耐看(12485赞)",
+          "国风首饰断舍离！来帮我投票吧，我听你们的(11777赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "All色单品召集令",
+        "view_num": 6189605,
+        "view_yi": 0.06,
+        "join_num": 193,
+        "sample_notes": [
+          "🩰粉色系合集！你的少女甜心💫初春约会穿搭～(20035赞)",
+          "甜心狙击手💗甜蜜💯粉色系穿搭合集(6728赞)"
+        ]
+      }
+    ],
+    "all_hot_topics": [
+      {
+        "category": "知识",
+        "topic_name": "小情侣的日常",
+        "view_num": 33789760498,
+        "view_yi": 337.9,
+        "join_num": 870170,
+        "sample_notes": [
+          "❤️姐弟恋❤️怀孕后偷吃冰沙惹老公生气了😭(96963赞)",
+          "男朋友送我的奇奇怪怪礼物们😯(27931赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "小众旅行地",
+        "view_num": 15054768115,
+        "view_yi": 150.55,
+        "join_num": 3350161,
+        "sample_notes": [
+          "世界上真的有童话镇(50684赞)",
+          "我居然在皖南，找到了现实版的绿野仙踪(25038赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "早餐吃什么",
+        "view_num": 11520423026,
+        "view_yi": 115.2,
+        "join_num": 3167084,
+        "sample_notes": [
+          "十分钟搞定✅好吃到光盘的番茄荷包蛋焖面‼️(42675赞)",
+          "𝟯/𝟯𝟬 早餐｜料超足的🌮爆浆杂蔬芝士蛋饼(16475赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "好搭的裤子",
+        "view_num": 8672369325,
+        "view_yi": 86.72,
+        "join_num": 2765592,
+        "sample_notes": [
+          "【裤子👖分享（上）】超好穿超平价！(11993赞)",
+          "裤子穿了5678天吧！(3834赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "商业思维",
+        "view_num": 8281856246,
+        "view_yi": 82.82,
+        "join_num": 2555480,
+        "sample_notes": [
+          "如何靠自己两年时间轻松攒下40W⁉️(12428赞)",
+          "用0撬动1000万，聪明是把资源整合做到极致(8750赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "高个子穿搭",
+        "view_num": 7862158819,
+        "view_yi": 78.62,
+        "join_num": 1455186,
+        "sample_notes": [
+          "#裤子分享#裤长110+穿上变腿精的拖地裤2️⃣(7730赞)",
+          "175高个子🛒甜酷辣妹半身裙合集｜显瘦遮肉(5683赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "每日练字打卡",
+        "view_num": 6394204166,
+        "view_yi": 63.94,
+        "join_num": 2296581,
+        "sample_notes": [
+          "【手写】自制玫瑰花墨水，帮忙取个名字吧(90946赞)",
+          "瘦金体练字记录｜又到了一个平台期(14406赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "趣味知识科普",
+        "view_num": 6361364093,
+        "view_yi": 63.61,
+        "join_num": 256713,
+        "sample_notes": [
+          "龙生九子，个个都不像他爹！真相让你裂开...(200373赞)",
+          "为什么苍蝇一停下来就喜欢搓手？(18312赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "一起去露营",
+        "view_num": 5516153802,
+        "view_yi": 55.16,
+        "join_num": 2797171,
+        "sample_notes": [
+          "我按照动画里的方式去露营，结果。。（一）(4355赞)",
+          "上海夏夜的小浪漫🏕露营氛围感露天电影(3793赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "人生感悟",
+        "view_num": 5408968283,
+        "view_yi": 54.09,
+        "join_num": 1047398,
+        "sample_notes": [
+          "勇敢打回去，不做软柿子(33604赞)",
+          "给所有现在感到不开心的人(30858赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "如何拯救痘痘肌",
+        "view_num": 5028815933,
+        "view_yi": 50.29,
+        "join_num": 888528,
+        "sample_notes": [
+          "祛痘干货✅脸上不同位置痘痘⚠️进来对号入座(85267赞)",
+          "很详细了吧？！！这回学废了吗！！！(36987赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "家庭教育经验分享",
+        "view_num": 5021160256,
+        "view_yi": 50.21,
+        "join_num": 1039416,
+        "sample_notes": [
+          "养废一个男孩很简单，希望你家不会这样(58133赞)",
+          "专治孩子不满足就哭‼️试试这4步💪(22552赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "法式穿搭",
+        "view_num": 4472253830,
+        "view_yi": 44.72,
+        "join_num": 2942315,
+        "sample_notes": [
+          "约会必看！法式风格燎汉高手(4978赞)",
+          "法式穿搭｜春天就是要穿格纹呀(3487赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "论文写作",
+        "view_num": 4010840453,
+        "view_yi": 40.11,
+        "join_num": 1089076,
+        "sample_notes": [
+          "二本-985|本科生一篇普刊搞定奖学金和考研(4686赞)",
+          "如何整理文献笔记❓内附整理模板及方法(4480赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "面条的花式做法",
+        "view_num": 3405687595,
+        "view_yi": 34.06,
+        "join_num": 340820,
+        "sample_notes": [
+          "真的墙裂推荐这个葱油拌面，真的太太太香啦(240011赞)",
+          "搅拌搅拌香到直接手抓着吃起来❗️凉拌方便面(62897赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "沉浸式化妆",
+        "view_num": 2573945343,
+        "view_yi": 25.74,
+        "join_num": 267960,
+        "sample_notes": [
+          "春日出游🎀粉嫩日常妆🎧进来休息一下(4715赞)",
+          "原相机｜沉浸式化妆｜有点不一样的甜酷妆(2716赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "我的兼职日常",
+        "view_num": 2101560703,
+        "view_yi": 21.02,
+        "join_num": 611187,
+        "sample_notes": [
+          "普通大学生如何实现经济自由🔗(8205赞)",
+          "0成本‼️低门槛‼️在家也能轻松赚钱💰💰💰(6451赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "我的兴趣不小众",
+        "view_num": 1869459902,
+        "view_yi": 18.69,
+        "join_num": 341029,
+        "sample_notes": [
+          "戳戳绣有毒啊！戳一下午都停不下来！(20642赞)",
+          "见过会发光的画吗？画画梵高星空水彩教程(4453赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "面膜分享",
+        "view_num": 1829330587,
+        "view_yi": 18.29,
+        "join_num": 595666,
+        "sample_notes": [
+          "♥心头爱贴片面膜/酸/爆补水/美bai/修护~(62399赞)",
+          "没他们！我要大哭三百回😭7款姐超爱的面膜！(11251赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "美容养颜食谱",
+        "view_num": 1747689100,
+        "view_yi": 17.48,
+        "join_num": 286259,
+        "sample_notes": [
+          "美容养颜汤，喝出好气色，手脚冰凉不再怕(48340赞)",
+          "天天喝它省了美白针的钱｜我的平价美白药膳(31445赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "高颜值巧克力",
+        "view_num": 1704032939,
+        "view_yi": 17.04,
+        "join_num": 380407,
+        "sample_notes": [
+          "瑞士百年老牌巧克力‼️宇宙最贵Blondel 💰(67565赞)",
+          "巧克力糯米船｜简单有爱的伴手礼，一起试试吧(8472赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "手帐胶带",
+        "view_num": 1619132954,
+        "view_yi": 16.19,
+        "join_num": 829951,
+        "sample_notes": [
+          "橙子｜去工厂看看印刷手帐胶带全过程(6885赞)",
+          "【手帐素材】手帐胶带的72种画法（1）(6565赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "苏州旅行",
+        "view_num": 1549203121,
+        "view_yi": 15.49,
+        "join_num": 334904,
+        "sample_notes": [
+          "苏州莲蓬季｜来皮市街感受人间烟火🍃(4107赞)",
+          "苏州一日游🍃(2464赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "夜宵好去处",
+        "view_num": 1513911007,
+        "view_yi": 15.14,
+        "join_num": 725226,
+        "sample_notes": [
+          "沈阳烤鸡架，骨头都香疯了！(11422赞)",
+          "能馋死摄影师的成都蹄花汤！(3465赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "男生改造计划",
+        "view_num": 1292793681,
+        "view_yi": 12.93,
+        "join_num": 216845,
+        "sample_notes": [
+          "颜值如何呈火箭式飙升 | 男生必看！逆袭干货(70367赞)",
+          "小个子显高穿搭分享！160秒变180(31698赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "眼线到底怎么画",
+        "view_num": 1210263075,
+        "view_yi": 12.1,
+        "join_num": 85882,
+        "sample_notes": [
+          "3种保姆级眼线画法✅ 0失误 新手一看就会！(112588赞)",
+          "4种常用下眼线教程｜不显凶 有手就会！(51167赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "奶油胶手机壳",
+        "view_num": 1021968839,
+        "view_yi": 10.22,
+        "join_num": 400898,
+        "sample_notes": [
+          "奶油胶手机壳||挤胶手法(38577赞)",
+          "✨巴洛克奶蓝复古水晶原创奶油胶手机壳(15470赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "新手必备化妆刷",
+        "view_num": 989730544,
+        "view_yi": 9.9,
+        "join_num": 322013,
+        "sample_notes": [
+          "自用化妆刷合集！新手化妆干货~无广纯分享(74242赞)",
+          "11套新手化妆套刷红黑榜‼️美丽辣鸡不要买😨(53705赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "让人无法拒绝的饼干",
+        "view_num": 919510468,
+        "view_yi": 9.2,
+        "join_num": 303890,
+        "sample_notes": [
+          "❗️酥到掉渣，比买的还要好吃的家庭版桃酥❗️(86052赞)",
+          "分享一些真正好吃的饼干！！一口气干一袋(31299赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "我的卫衣够潮",
+        "view_num": 893621053,
+        "view_yi": 8.94,
+        "join_num": 382971,
+        "sample_notes": [
+          "OOTD | 秋季卫衣来喽！🍂百搭显白橄榄绿(7050赞)",
+          "秋冬美式复古加绒卫衣⚾️小众百搭平价款(4439赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "宝宝睡眠日记",
+        "view_num": 846605153,
+        "view_yi": 8.47,
+        "join_num": 208632,
+        "sample_notes": [
+          "3分钟教你戒抱睡‼️保姆级自主入睡训练教程(13683赞)",
+          "宝宝频繁夜醒爱哭闹｜应对方式全攻略✅(3984赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "我的国风妆造",
+        "view_num": 800970763,
+        "view_yi": 8.01,
+        "join_num": 172650,
+        "sample_notes": [
+          "“你这手腕胎记 竟与我那白狐一模一样”(24882赞)",
+          "超温柔明制发型教程(22083赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "葡萄酒品酒笔记",
+        "view_num": 736390712,
+        "view_yi": 7.36,
+        "join_num": 453934,
+        "sample_notes": [
+          "🍷｜对普通女生友好的半干白荔枝气味炸裂！(4171赞)",
+          "蜜柚/青柠/柑橘 夏日清爽法国雷司令酒(1983赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "日常高光",
+        "view_num": 721329269,
+        "view_yi": 7.21,
+        "join_num": 100161,
+        "sample_notes": [
+          "网🔥高光避雷种草👌好不好用一看就知道(7485赞)",
+          "不看后悔👅神仙绝美高光大推荐🙌超显皮肤白(4754赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "我的煲汤秘籍",
+        "view_num": 707674707,
+        "view_yi": 7.08,
+        "join_num": 144908,
+        "sample_notes": [
+          "‼️3步搞定最鲜美好喝又暖胃的玉米排骨汤‼️(31636赞)",
+          "健脾名方四神汤🔥调理脾胃虚弱去湿热✌(3423赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "一起逛夜市",
+        "view_num": 682865489,
+        "view_yi": 6.83,
+        "join_num": 167691,
+        "sample_notes": [
+          "厦门｜🔴“梦工厂市集”走  宝贝一起去逛(17828赞)",
+          "杭州地摊！夜市！这回武林夜市赢了！(2631赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "精华深度测评",
+        "view_num": 679859547,
+        "view_yi": 6.8,
+        "join_num": 61132,
+        "sample_notes": [
+          "我的年度盘点｜17款大牌抗老精华大测评(17835赞)",
+          "千万别省，越省越浪费💰(6226赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "热缩片",
+        "view_num": 649281789,
+        "view_yi": 6.49,
+        "join_num": 193349,
+        "sample_notes": [
+          "熱縮片吊飾🤍(14131赞)",
+          "热缩片铃兰(8866赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "最全待产包清单",
+        "view_num": 618652210,
+        "view_yi": 6.19,
+        "join_num": 97352,
+        "sample_notes": [
+          "已生完4个月宝妈|告诉你待产包怎么囤🖤(18962赞)",
+          "产后经验总结｜待产包这样囤0闲置～附清单🧾(8910赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "无墨镜不出门",
+        "view_num": 574353385,
+        "view_yi": 5.74,
+        "join_num": 328126,
+        "sample_notes": [
+          "跟我一起走吗(3208赞)",
+          "分享我最爱的墨镜🕶️只要15💰(2367赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "最爱喝的酸奶",
+        "view_num": 503409646,
+        "view_yi": 5.03,
+        "join_num": 125998,
+        "sample_notes": [
+          "❌这些酸奶，别买❗️大家平时爱喝哪款酸奶？(398924赞)",
+          "越喝越胖的酸奶你踩雷了吗❓❗️(37211赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "小颗粒积木",
+        "view_num": 451916171,
+        "view_yi": 4.52,
+        "join_num": 219556,
+        "sample_notes": [
+          "🌌拼个积木 简单快乐(4874赞)",
+          "宝藏玩具！让人又爱又恨的积木体验(2387赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "护肤品成分大起底",
+        "view_num": 420960550,
+        "view_yi": 4.21,
+        "join_num": 41162,
+        "sample_notes": [
+          "终于可以洗头了！去屑油头选这些洗发水(9216赞)",
+          "警惕！36款润唇膏检出致💀物？！别再用了(5788赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "拍照超美的展览",
+        "view_num": 388722992,
+        "view_yi": 3.89,
+        "join_num": 174878,
+        "sample_notes": [
+          "魔都看展｜草间弥生=上海最好拍的免费展览(4385赞)",
+          "北京|2021年度治愈告白气球展：此时此刻🎈(3624赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "拍拍家乡风景",
+        "view_num": 368808873,
+        "view_yi": 3.69,
+        "join_num": 239642,
+        "sample_notes": [
+          "自驾中国第260天，我的家乡 就是这样的小桥(3430赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "自制猫窝",
+        "view_num": 335644589,
+        "view_yi": 3.36,
+        "join_num": 78032,
+        "sample_notes": [
+          "猫窝自制−超简单新年窝（附过程）(10729赞)",
+          "让猫主子疯狂爱上的猫窝🏠不睡来打我🙋(7981赞)"
+        ]
+      },
+      {
+        "category": "美妆",
+        "topic_name": "我的彩妆测评",
+        "view_num": 298243358,
+        "view_yi": 2.98,
+        "join_num": 3480,
+        "sample_notes": [
+          "害我肿脸？酵色Joocyee全线测评！无广说人话(28046赞)",
+          "日系平价彩妆第④弹｜学生党新手不迷路👋🏻(9865赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "干花制作",
+        "view_num": 265805063,
+        "view_yi": 2.66,
+        "join_num": 111649,
+        "sample_notes": [
+          "把男朋友的爱保存❤️(17014赞)",
+          "第一次制作干花 ✅(8672赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "主题公园分享",
+        "view_num": 221722077,
+        "view_yi": 2.22,
+        "join_num": 50138,
+        "sample_notes": [
+          "上海迪士尼✨夏天童话世界里的星芒烟花(11578赞)",
+          "惠州🔥全惠州最大的蹦床主题公园‼️(6300赞)"
+        ]
+      },
+      {
+        "category": "知识",
+        "topic_name": "解忧实验室",
+        "view_num": 119768119,
+        "view_yi": 1.2,
+        "join_num": 1744,
+        "sample_notes": [
+          "学会安慰🫂做一个暖入心尖的人💕治愈心理学(53280赞)",
+          "女生一定要学会跟男朋友翻旧账！(36699赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "平价西装推荐",
+        "view_num": 117358979,
+        "view_yi": 1.17,
+        "join_num": 19163,
+        "sample_notes": [
+          "属于秋天的颜色/百褶裙➕西装 奶茶色穿搭！(11338赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "迪士尼周边民宿",
+        "view_num": 63367631,
+        "view_yi": 0.63,
+        "join_num": 1132,
+        "sample_notes": [
+          "纯白梦幻的迪士尼周边民宿被我找到了！(182794赞)",
+          "迪士尼周边新开的民宿竟然可以免费换装！(10560赞)"
+        ]
+      },
+      {
+        "category": "出行",
+        "topic_name": "探访边陲小镇",
+        "view_num": 62981361,
+        "view_yi": 0.63,
+        "join_num": 1344,
+        "sample_notes": [
+          "宝藏延吉，感觉自己出了一趟国(47963赞)",
+          "毕业旅行去云南吧，美食天堂＆边陲小镇芒市(39417赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "色彩穿搭挑战",
+        "view_num": 55010753,
+        "view_yi": 0.55,
+        "join_num": 14547,
+        "sample_notes": [
+          "变成泫雅的3种方法(7798赞)",
+          "绝了❗️去迪士尼这么穿🤫｜超实用穿搭指南(4674赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "买不买试装间",
+        "view_num": 51648003,
+        "view_yi": 0.52,
+        "join_num": 9696,
+        "sample_notes": [
+          "穿搭分享-简约单品 时髦搭配 基础又耐看(12485赞)",
+          "国风首饰断舍离！来帮我投票吧，我听你们的(11777赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "古法口脂",
+        "view_num": 39768354,
+        "view_yi": 0.4,
+        "join_num": 364,
+        "sample_notes": [
+          "好美的蓝色星河(1192赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "折叠紫菜包饭太有趣了",
+        "view_num": 17098529,
+        "view_yi": 0.17,
+        "join_num": 338,
+        "sample_notes": [
+          "🔥折叠紫菜包饭太有趣了｜一次做了三种口味(22390赞)",
+          "6款超好吃的折叠饭团💕两分钟搞定元气早餐(13473赞)"
+        ]
+      },
+      {
+        "category": "兴趣爱好",
+        "topic_name": "给镜子化个妆",
+        "view_num": 10786747,
+        "view_yi": 0.11,
+        "join_num": 75,
+        "sample_notes": [
+          "超轻粘土｜不到16元的DIY彩虹镜(27768赞)",
+          "“📥🪞🖍”𝗗𝗜𝗬了一下镜子(4790赞)"
+        ]
+      },
+      {
+        "category": "时尚",
+        "topic_name": "All色单品召集令",
+        "view_num": 6189605,
+        "view_yi": 0.06,
+        "join_num": 193,
+        "sample_notes": [
+          "🩰粉色系合集！你的少女甜心💫初春约会穿搭～(20035赞)",
+          "甜心狙击手💗甜蜜💯粉色系穿搭合集(6728赞)"
+        ]
+      },
+      {
+        "category": "美食",
+        "topic_name": "咖啡topping",
+        "view_num": 5285045,
+        "view_yi": 0.05,
+        "join_num": 564,
+        "sample_notes": [
+          "麦当劳新品太阳拿铁！自制竟然只要2.99元！(50168赞)",
+          "M记超火的荷包蛋咖啡，我连声音都做出来了(6557赞)"
+        ]
+      }
+    ],
+    "official_activities": []
+  },
+  "niche_viral": {
+    "version": "2.0-competitor-imitation",
+    "status": "ok",
+    "generated_at": "2026-12-13 13:24:22",
+    "date": "2026-12-13",
+    "filters": {
+      "sort_by": "最多点赞 (Vue hover activated)",
+      "pure_c_end_filter": true
+    },
+    "search_stats": [
+      {
+        "keyword": "AI穿搭博主",
+        "sort_by": "最多点赞",
+        "publish_time": "半年内",
+        "track": "ai_peer",
+        "raw_feeds": 42,
+        "valid_c_end_notes": 22
+      },
+      {
+        "keyword": "AI穿搭 视频",
+        "sort_by": "最多点赞",
+        "publish_time": "一周内",
+        "track": "ai_peer_weekly",
+        "raw_feeds": 42,
+        "valid_c_end_notes": 18
+      },
+      {
+        "keyword": "AI冬日穿搭",
+        "sort_by": "最多点赞",
+        "publish_time": "半年内",
+        "track": "ai_peer",
+        "raw_feeds": 42,
+        "valid_c_end_notes": 22
+      },
+      {
+        "keyword": "AI变装 穿搭",
+        "sort_by": "最多点赞",
+        "publish_time": "半年内",
+        "track": "ai_peer",
+        "raw_feeds": 42,
+        "valid_c_end_notes": 28
+      },
+      {
+        "keyword": "AI穿搭 提示词",
+        "sort_by": "最多点赞",
+        "publish_time": "半年内",
+        "track": "ai_peer",
+        "raw_feeds": 42,
+        "valid_c_end_notes": 16
+      },
+      {
+        "keyword": "冬日穿搭 卡点换装",
+        "sort_by": "最多点赞",
+        "publish_time": "一周内",
+        "track": "native_ootd_template",
+        "raw_feeds": 42,
+        "valid_c_end_notes": 8
+      }
+    ],
+    "total_unique_notes": 107,
+    "ranked_all": [
+      {
+        "feed_id": "6af726e3000000002b0242fb",
+        "xsec_token": "ABN5dl71gSORGt9Pg70Kc2FYdQbydF_VKq2Q6SVc_g20U=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "如何用AI做穿搭博主？【小白0基础教程】",
+        "author": "直男山禾",
+        "user_id": "61fd5b82000000001000aa1d",
+        "publish_time": "11-13",
+        "liked": 11000,
+        "collected": 16000,
+        "comments": 433,
+        "shared": 2530,
+        "viral_score": 39036.5,
+        "collect_like_ratio": 1.45,
+        "comment_like_ratio": 0.039,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6af726e3000000002b0242fb?xsec_token=ABN5dl71gSORGt9Pg70Kc2FYdQbydF_VKq2Q6SVc_g20U=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ae6c7d3000000000602ea70",
+        "xsec_token": "ABiWJE9xFWHU1JPZhR7WWojpskMwI2mF_VVhl0KuYIQzU=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "冬季的第一场雪❄️",
+        "author": "玉米粒AIGC",
+        "user_id": "5dc5602c0000000001008614",
+        "publish_time": "11-01",
+        "liked": 7787,
+        "collected": 2467,
+        "comments": 95,
+        "shared": 884,
+        "viral_score": 13069.5,
+        "collect_like_ratio": 0.32,
+        "comment_like_ratio": 0.012,
+        "niche_hits": [
+          "冬",
+          "ai",
+          "aigc"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae6c7d3000000000602ea70?xsec_token=ABiWJE9xFWHU1JPZhR7WWojpskMwI2mF_VVhl0KuYIQzU=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6abe591c000000001203eea8",
+        "xsec_token": "ABWTSPvlQ5gHhe7uwa_VQOTmWBB8lke-i9oZvb_Yl8vg8=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥风扇创意变装转场！太好玩了！附教程！",
+        "author": "AI创意社",
+        "user_id": "6a0af62f0000000002001404",
+        "publish_time": "10-01",
+        "liked": 10000,
+        "collected": 1785,
+        "comments": 41,
+        "shared": 107,
+        "viral_score": 12794.1,
+        "collect_like_ratio": 0.18,
+        "comment_like_ratio": 0.004,
+        "niche_hits": [
+          "变装",
+          "转场",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6abe591c000000001203eea8?xsec_token=ABWTSPvlQ5gHhe7uwa_VQOTmWBB8lke-i9oZvb_Yl8vg8=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b15252a000000000f03261d",
+        "xsec_token": "ABCcZFk6ckKHRXQez2sLXkphFMNoLt1cWeEzqvI4lvbcc=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": true,
+        "title": "配饰不基础 穿搭也不基础",
+        "author": "方妖金",
+        "user_id": "5f30f96900000000010048dd",
+        "publish_time": "6天前",
+        "liked": 7474,
+        "collected": 1558,
+        "comments": 419,
+        "shared": 63,
+        "viral_score": 10816.1,
+        "collect_like_ratio": 0.21,
+        "comment_like_ratio": 0.056,
+        "niche_hits": [
+          "穿搭"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 视频"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b15252a000000000f03261d?xsec_token=ABCcZFk6ckKHRXQez2sLXkphFMNoLt1cWeEzqvI4lvbcc=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6a97a164000000002502cb77",
+        "xsec_token": "ABkFuxT-HREhivFo6oLE5-S87hjmdF4AlB_5JNNWRPpJ4=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥穿搭创意视频！太好看了！附教程！",
+        "author": "AI设计师",
+        "user_id": "6a6aa7cd0000000013003800",
+        "publish_time": "09-02",
+        "liked": 6316,
+        "collected": 2304,
+        "comments": 25,
+        "shared": 76,
+        "viral_score": 9740.9,
+        "collect_like_ratio": 0.36,
+        "comment_like_ratio": 0.004,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6a97a164000000002502cb77?xsec_token=ABkFuxT-HREhivFo6oLE5-S87hjmdF4AlB_5JNNWRPpJ4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b1a673c000000002903fa53",
+        "xsec_token": "ABPhhwrZDLUJZRRneJFZKp5dQ7fPl6txasuQ7D-SASEuE=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": true,
+        "title": "AI做车站变装，视频+网站一次性搞定～",
+        "author": "刘量AI",
+        "user_id": "5d19ffa800000000100375a8",
+        "publish_time": "2天前",
+        "liked": 6739,
+        "collected": 150,
+        "comments": 38,
+        "shared": 34,
+        "viral_score": 9592.0,
+        "collect_like_ratio": 0.02,
+        "comment_like_ratio": 0.006,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 视频",
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b1a673c000000002903fa53?xsec_token=ABPhhwrZDLUJZRRneJFZKp5dQ7fPl6txasuQ7D-SASEuE=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ad22669000000001402c119",
+        "xsec_token": "ABDeRsN87rYwwdgA94vUHcALBM_CCuxZjpQrcz_itJ-3M=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "电梯变装 | 创意变装新玩法~",
+        "author": "AI日记",
+        "user_id": "5e8bd5bc00000000010069b5",
+        "publish_time": "10-16",
+        "liked": 4691,
+        "collected": 3047,
+        "comments": 80,
+        "shared": 34,
+        "viral_score": 9218.0,
+        "collect_like_ratio": 0.65,
+        "comment_like_ratio": 0.017,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ad22669000000001402c119?xsec_token=ABDeRsN87rYwwdgA94vUHcALBM_CCuxZjpQrcz_itJ-3M=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6affb9dd000000002b02a4d1",
+        "xsec_token": "ABwCvW51VqrpA4I0HWFwLJjcZTmWB_KSK9dAepK-dtVN4=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "创意电梯变装穿搭展示视频制作教程",
+        "author": "Frozen AI",
+        "user_id": "66a0e3db0000000024022525",
+        "publish_time": "11-20",
+        "liked": 5934,
+        "collected": 1338,
+        "comments": 29,
+        "shared": 9,
+        "viral_score": 7895.9,
+        "collect_like_ratio": 0.23,
+        "comment_like_ratio": 0.005,
+        "niche_hits": [
+          "穿搭",
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6affb9dd000000002b02a4d1?xsec_token=ABwCvW51VqrpA4I0HWFwLJjcZTmWB_KSK9dAepK-dtVN4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6afacd7a000000001603de0a",
+        "xsec_token": "AB2-Zx4pw_3zXllBUw5gCUfx2ZW7En1xS67TS0Cyfl8a4=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai现代甜妹穿搭提示词来了！",
+        "author": "DD-拾光葵",
+        "user_id": "5afd901a6b58b75b03df8f47",
+        "publish_time": "昨天 18:40",
+        "liked": 3593,
+        "collected": 2033,
+        "comments": 189,
+        "shared": 222,
+        "viral_score": 7311.3,
+        "collect_like_ratio": 0.57,
+        "comment_like_ratio": 0.053,
+        "niche_hits": [
+          "穿搭",
+          "ai",
+          "提示词"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 提示词"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6afacd7a000000001603de0a?xsec_token=AB2-Zx4pw_3zXllBUw5gCUfx2ZW7En1xS67TS0Cyfl8a4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ae1e1a3000000002b0032e0",
+        "xsec_token": "ABkfWPVTCp1ayTvW3QrrL7lii43IP0mkTBHLth56z9hmI=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "用AI做个穿搭博主",
+        "author": "普渡众神花",
+        "user_id": "5b25cb11e8ac2b09a3421d97",
+        "publish_time": "10-28",
+        "liked": 2017,
+        "collected": 2577,
+        "comments": 90,
+        "shared": 749,
+        "viral_score": 7198.0,
+        "collect_like_ratio": 1.28,
+        "comment_like_ratio": 0.045,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae1e1a3000000002b0032e0?xsec_token=ABkfWPVTCp1ayTvW3QrrL7lii43IP0mkTBHLth56z9hmI=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6afbb6c0000000002b01db60",
+        "xsec_token": "ABVQUlMcUm450Am-cPOrrWpXwi8iccAh3aW-cJPOuWNKc=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "如何用AI做服装穿搭？附详细教程🔥",
+        "author": "料到Ai",
+        "user_id": "60d810bc000000002002e0b8",
+        "publish_time": "11-17",
+        "liked": 1964,
+        "collected": 2339,
+        "comments": 179,
+        "shared": 317,
+        "viral_score": 6256.7,
+        "collect_like_ratio": 1.19,
+        "comment_like_ratio": 0.091,
+        "niche_hits": [
+          "穿搭",
+          "服装",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6afbb6c0000000002b01db60?xsec_token=ABVQUlMcUm450Am-cPOrrWpXwi8iccAh3aW-cJPOuWNKc=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ac3682000000000150148fe",
+        "xsec_token": "ABr2gRFfPP5aN4UdZcfwzy4pYSvUIHTchs5n8LCmU8Qhw=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "用ai搞定超级有创意的风扇变装（教程）",
+        "author": "洋咩咩",
+        "user_id": "604d701e000000000101c216",
+        "publish_time": "10-05",
+        "liked": 2096,
+        "collected": 2113,
+        "comments": 60,
+        "shared": 575,
+        "viral_score": 6239.2,
+        "collect_like_ratio": 1.01,
+        "comment_like_ratio": 0.029,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ac3682000000000150148fe?xsec_token=ABr2gRFfPP5aN4UdZcfwzy4pYSvUIHTchs5n8LCmU8Qhw=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b085764000000002b02a9f2",
+        "xsec_token": "ABtajDYAh0mMOD0EmYU1XB_PrteqjtqaSyeiCOIt172lc=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "“mimimimi”双人变装教程来啦❗",
+        "author": "一只会AI的兔子",
+        "user_id": "5d3593df0000000010014ef4",
+        "publish_time": "11-26",
+        "liked": 4071,
+        "collected": 1251,
+        "comments": 26,
+        "shared": 37,
+        "viral_score": 5954.0,
+        "collect_like_ratio": 0.31,
+        "comment_like_ratio": 0.006,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b085764000000002b02a9f2?xsec_token=ABtajDYAh0mMOD0EmYU1XB_PrteqjtqaSyeiCOIt172lc=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6afc04d2000000001803aa1f",
+        "xsec_token": "ABUD4p8vN5b9nNG5eWPNHMTx-oykLoBcomd0VXqUFdJdc=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥街头变装玩法！太好玩了！附教程！",
+        "author": "AI设计师",
+        "user_id": "6a6aa7cd0000000013003800",
+        "publish_time": "11-17",
+        "liked": 3306,
+        "collected": 1588,
+        "comments": 15,
+        "shared": 36,
+        "viral_score": 5631.5,
+        "collect_like_ratio": 0.48,
+        "comment_like_ratio": 0.005,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6afc04d2000000001803aa1f?xsec_token=ABUD4p8vN5b9nNG5eWPNHMTx-oykLoBcomd0VXqUFdJdc=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6af7029d00000000180398e3",
+        "xsec_token": "ABN5dl71gSORGt9Pg70Kc2Fc057817IUn7hUvg6dg24Bo=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🎨vlog29|一分钟学会用ai做穿搭博主",
+        "author": "做设计的猕猴桃",
+        "user_id": "609111790000000001008831",
+        "publish_time": "11-13",
+        "liked": 1805,
+        "collected": 1932,
+        "comments": 57,
+        "shared": 263,
+        "viral_score": 5125.7,
+        "collect_like_ratio": 1.07,
+        "comment_like_ratio": 0.032,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6af7029d00000000180398e3?xsec_token=ABN5dl71gSORGt9Pg70Kc2Fc057817IUn7hUvg6dg24Bo=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6aedc8620000000023004b00",
+        "xsec_token": "ABEpbp6fIypy7BgD1fsN1et_O54rLUCxmL4MJbUWvbBB4=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥爆火创意换装转场！太好玩了！附教程！",
+        "author": "AI设计师",
+        "user_id": "6a6aa7cd0000000013003800",
+        "publish_time": "11-06",
+        "liked": 2622,
+        "collected": 1604,
+        "comments": 22,
+        "shared": 60,
+        "viral_score": 5030.6,
+        "collect_like_ratio": 0.61,
+        "comment_like_ratio": 0.008,
+        "niche_hits": [
+          "换装",
+          "转场",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6aedc8620000000023004b00?xsec_token=ABEpbp6fIypy7BgD1fsN1et_O54rLUCxmL4MJbUWvbBB4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ac29765000000001203a4cf",
+        "xsec_token": "ABl6Pp29pSUlEEpzQC9NiNJ8GZsI6Fh6cyADv6yckpySY=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "ai女装图片保姆级教程！",
+        "author": "Zeros",
+        "user_id": "5d80ac890000000001001f33",
+        "publish_time": "10-05",
+        "liked": 1640,
+        "collected": 1753,
+        "comments": 73,
+        "shared": 310,
+        "viral_score": 4834.7,
+        "collect_like_ratio": 1.07,
+        "comment_like_ratio": 0.045,
+        "niche_hits": [
+          "女装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ac29765000000001203a4cf?xsec_token=ABl6Pp29pSUlEEpzQC9NiNJ8GZsI6Fh6cyADv6yckpySY=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b153cca000000001502607d",
+        "xsec_token": "ABCcZFk6ckKHRXQez2sLXkph9hXrV8MK8VzPC6-k2JxiU=",
+        "note_type": "video",
+        "benchmark_track": "native_ootd_template",
+        "is_weekly_fresh": true,
+        "title": "用转场打开我的阿勒泰之旅🐰❄️❤️",
+        "author": "这位小朋友很厉害",
+        "user_id": "5b272f736b58b7056dd5f160",
+        "publish_time": "6天前",
+        "liked": 2325,
+        "collected": 1029,
+        "comments": 82,
+        "shared": 318,
+        "viral_score": 4543.0,
+        "collect_like_ratio": 0.44,
+        "comment_like_ratio": 0.035,
+        "niche_hits": [
+          "转场"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "冬日穿搭 卡点换装"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b153cca000000001502607d?xsec_token=ABCcZFk6ckKHRXQez2sLXkph9hXrV8MK8VzPC6-k2JxiU=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ac78379000000000a024d9f",
+        "xsec_token": "ABNhP7Wr8J_p4vt7aQGdlEBxMAh4ahynIB56ddsYqAoi4=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥电梯变装转场视频！太好玩了！附教程！",
+        "author": "AI设计师",
+        "user_id": "6a6aa7cd0000000013003800",
+        "publish_time": "10-08",
+        "liked": 2679,
+        "collected": 1215,
+        "comments": 13,
+        "shared": 17,
+        "viral_score": 4443.1,
+        "collect_like_ratio": 0.45,
+        "comment_like_ratio": 0.005,
+        "niche_hits": [
+          "变装",
+          "转场",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ac78379000000000a024d9f?xsec_token=ABNhP7Wr8J_p4vt7aQGdlEBxMAh4ahynIB56ddsYqAoi4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b1108df000000000d0397dc",
+        "xsec_token": "AB4jd2USOplFWGvcCjXAu3YgoJVSDAQSC2yQtF7oPI--E=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": true,
+        "title": "0实拍🤯超真实AI穿搭素材制作全流程",
+        "author": "陶特斯",
+        "user_id": "5c519dad000000001202ca0d",
+        "publish_time": "12-03",
+        "liked": 1148,
+        "collected": 1127,
+        "comments": 59,
+        "shared": 210,
+        "viral_score": 4389.3,
+        "collect_like_ratio": 0.98,
+        "comment_like_ratio": 0.051,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b1108df000000000d0397dc?xsec_token=AB4jd2USOplFWGvcCjXAu3YgoJVSDAQSC2yQtF7oPI--E=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6aca09a60000000018018586",
+        "xsec_token": "ABLwcBgc-ONa-bhAb-y3qR3zhRb9o-yyf9Q2p-sBs-NgU=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai现代女生穿搭提示词来了！",
+        "author": "DD-拾光葵",
+        "user_id": "5afd901a6b58b75b03df8f47",
+        "publish_time": "10-10",
+        "liked": 1846,
+        "collected": 1294,
+        "comments": 56,
+        "shared": 97,
+        "viral_score": 3972.2,
+        "collect_like_ratio": 0.7,
+        "comment_like_ratio": 0.03,
+        "niche_hits": [
+          "穿搭",
+          "ai",
+          "提示词"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 提示词"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6aca09a60000000018018586?xsec_token=ABLwcBgc-ONa-bhAb-y3qR3zhRb9o-yyf9Q2p-sBs-NgU=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b0d0ada000000002a028211",
+        "xsec_token": "AB6d6QTVhwRM9fpc06juJjdFA8oq_4pd7PQndcEOZEJwM=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "守护甜心的风扇变装🎀✨✨",
+        "author": "安安然",
+        "user_id": "5c935dfc0000000012024815",
+        "publish_time": "11-30",
+        "liked": 2990,
+        "collected": 215,
+        "comments": 71,
+        "shared": 176,
+        "viral_score": 3785.3,
+        "collect_like_ratio": 0.07,
+        "comment_like_ratio": 0.024,
+        "niche_hits": [
+          "变装"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b0d0ada000000002a028211?xsec_token=AB6d6QTVhwRM9fpc06juJjdFA8oq_4pd7PQndcEOZEJwM=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6a44b5530000000008003333",
+        "xsec_token": "AB3kyJsLJ7b8NTD1TGl3re5PLJyU2qEC0uctlnOivzL3c=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "新手友好✅1分钟学会用AI做穿搭视频",
+        "author": "悠悠学姐聊AI",
+        "user_id": "686e1fd7000000001d014cba",
+        "publish_time": "07-03",
+        "liked": 1438,
+        "collected": 1128,
+        "comments": 130,
+        "shared": 95,
+        "viral_score": 3513.2,
+        "collect_like_ratio": 0.78,
+        "comment_like_ratio": 0.09,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6a44b5530000000008003333?xsec_token=AB3kyJsLJ7b8NTD1TGl3re5PLJyU2qEC0uctlnOivzL3c=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6aa38f64000000001001d54d",
+        "xsec_token": "ABQB4IUytcV12BirZugRv9lpPy4PGwDyGj24s29KVjWlc=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "普通人的我居然靠AI做了穿搭换装博主",
+        "author": "橘程是个小富婆",
+        "user_id": "64efb518000000000603315b",
+        "publish_time": "09-15",
+        "liked": 1078,
+        "collected": 1336,
+        "comments": 57,
+        "shared": 202,
+        "viral_score": 3454.5,
+        "collect_like_ratio": 1.24,
+        "comment_like_ratio": 0.053,
+        "niche_hits": [
+          "穿搭",
+          "换装",
+          "ai"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6aa38f64000000001001d54d?xsec_token=ABQB4IUytcV12BirZugRv9lpPy4PGwDyGj24s29KVjWlc=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6aeea42e000000000e036bd9",
+        "xsec_token": "AB5V-HV2Ka20k5jIia_16VPpVan386bj-eCsDZ8UGzO30=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "那个冬天",
+        "author": "斐不高冷_Faye",
+        "user_id": "5fd0b2d1000000000100751e",
+        "publish_time": "11-10",
+        "liked": 1854,
+        "collected": 589,
+        "comments": 51,
+        "shared": 267,
+        "viral_score": 3286.7,
+        "collect_like_ratio": 0.32,
+        "comment_like_ratio": 0.028,
+        "niche_hits": [
+          "冬"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6aeea42e000000000e036bd9?xsec_token=AB5V-HV2Ka20k5jIia_16VPpVan386bj-eCsDZ8UGzO30=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6af43fb9000000002b0055c6",
+        "xsec_token": "ABj_yq2KRVvl1druMtr_DFWDk8Fzt9ViqR46hZElg2UTQ=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "AI漫剧男主穿搭｜5种风格直接照着生成",
+        "author": "摸鱼小锦鲤",
+        "user_id": "6a33991a000000000f038800",
+        "publish_time": "11-11",
+        "liked": 1322,
+        "collected": 888,
+        "comments": 169,
+        "shared": 134,
+        "viral_score": 3228.9,
+        "collect_like_ratio": 0.67,
+        "comment_like_ratio": 0.128,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 提示词"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6af43fb9000000002b0055c6?xsec_token=ABj_yq2KRVvl1druMtr_DFWDk8Fzt9ViqR46hZElg2UTQ=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ac3a985000000000100a668",
+        "xsec_token": "ABr2gRFfPP5aN4UdZcfwzy4jIiqVqxKdHNuCK-oTQ2p9I=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "女user的衣柜（秋冬带图版）",
+        "author": "敏感肌",
+        "user_id": "61e678030000000010004e75",
+        "publish_time": "10-11",
+        "liked": 1387,
+        "collected": 1147,
+        "comments": 61,
+        "shared": 32,
+        "viral_score": 3202.9,
+        "collect_like_ratio": 0.83,
+        "comment_like_ratio": 0.044,
+        "niche_hits": [
+          "冬"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ac3a985000000000100a668?xsec_token=ABr2gRFfPP5aN4UdZcfwzy4jIiqVqxKdHNuCK-oTQ2p9I=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6acb9f9e00000000150050e5",
+        "xsec_token": "AB-BV0NOKhzk8Iu65fcOOY1JLzUdgZUd8AbxBljCQwKpU=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "AI视频教程：电梯变装穿搭创意视频",
+        "author": "AI小团子",
+        "user_id": "6097a171000000000100b518",
+        "publish_time": "10-11",
+        "liked": 1495,
+        "collected": 1142,
+        "comments": 8,
+        "shared": 23,
+        "viral_score": 3155.2,
+        "collect_like_ratio": 0.76,
+        "comment_like_ratio": 0.005,
+        "niche_hits": [
+          "穿搭",
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6acb9f9e00000000150050e5?xsec_token=AB-BV0NOKhzk8Iu65fcOOY1JLzUdgZUd8AbxBljCQwKpU=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ad224cd000000001403a21d",
+        "xsec_token": "ABDeRsN87rYwwdgA94vUHcAEufrQ4ulSiZbWmfKvb1o-Q=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥超有趣变装视频！太好玩了！附教程！",
+        "author": "AI设计师",
+        "user_id": "6a6aa7cd0000000013003800",
+        "publish_time": "10-16",
+        "liked": 1667,
+        "collected": 913,
+        "comments": 7,
+        "shared": 13,
+        "viral_score": 2986.1,
+        "collect_like_ratio": 0.55,
+        "comment_like_ratio": 0.004,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ad224cd000000001403a21d?xsec_token=ABDeRsN87rYwwdgA94vUHcAEufrQ4ulSiZbWmfKvb1o-Q=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ad1b498000000000a02185a",
+        "xsec_token": "AB4fVQ6s3RrmK89Bbj_lL6RKbGOk_iunIt6q46cV-ZYas=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "爆火的扇叶换装教程它来了！🔥",
+        "author": "AI灵感库",
+        "user_id": "6495489e000000001c0287cc",
+        "publish_time": "10-16",
+        "liked": 1616,
+        "collected": 823,
+        "comments": 14,
+        "shared": 10,
+        "viral_score": 2821.2,
+        "collect_like_ratio": 0.51,
+        "comment_like_ratio": 0.009,
+        "niche_hits": [
+          "换装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ad1b498000000000a02185a?xsec_token=AB4fVQ6s3RrmK89Bbj_lL6RKbGOk_iunIt6q46cV-ZYas=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ae31e97000000000e02578f",
+        "xsec_token": "ABd7WlrdqDY_XcftXvSOMshuuUabratSn656xv5XS54yY=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai秋冬服装造型提示词来了！",
+        "author": "DD-拾光葵",
+        "user_id": "5afd901a6b58b75b03df8f47",
+        "publish_time": "10-29",
+        "liked": 1356,
+        "collected": 808,
+        "comments": 28,
+        "shared": 61,
+        "viral_score": 2667.0,
+        "collect_like_ratio": 0.6,
+        "comment_like_ratio": 0.021,
+        "niche_hits": [
+          "冬",
+          "服装",
+          "ai",
+          "提示词"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭",
+          "AI穿搭 提示词"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae31e97000000000e02578f?xsec_token=ABd7WlrdqDY_XcftXvSOMshuuUabratSn656xv5XS54yY=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ad6173d000000002f02a44d",
+        "xsec_token": "ABXm4EInbZlYAn3jJIwhz4LMpq-NROen82hwtsDB832Nw=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥公交站台变装转场！太好玩了！附教程！",
+        "author": "喵笔三花",
+        "user_id": "6721b042000000001d02c947",
+        "publish_time": "10-19",
+        "liked": 1494,
+        "collected": 670,
+        "comments": 29,
+        "shared": 31,
+        "viral_score": 2560.3,
+        "collect_like_ratio": 0.45,
+        "comment_like_ratio": 0.019,
+        "niche_hits": [
+          "变装",
+          "转场"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ad6173d000000002f02a44d?xsec_token=ABXm4EInbZlYAn3jJIwhz4LMpq-NROen82hwtsDB832Nw=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6acce555000000001500e6ca",
+        "xsec_token": "ABlENACJedbYjmuAwFb7RfsviW2Mk4fp9kr0I9VpgqDRw=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "AI视频教程：电扇变装穿搭创意视频",
+        "author": "AI小团子",
+        "user_id": "6097a171000000000100b518",
+        "publish_time": "10-12",
+        "liked": 1473,
+        "collected": 712,
+        "comments": 5,
+        "shared": 14,
+        "viral_score": 2507.5,
+        "collect_like_ratio": 0.48,
+        "comment_like_ratio": 0.003,
+        "niche_hits": [
+          "穿搭",
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6acce555000000001500e6ca?xsec_token=ABlENACJedbYjmuAwFb7RfsviW2Mk4fp9kr0I9VpgqDRw=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6acb257f0000000018018d79",
+        "xsec_token": "AB-BV0NOKhzk8Iu65fcOOY1NTPH2Ki0RAxV9_wKur5qv4=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "电梯变装",
+        "author": "HE Design｜陈",
+        "user_id": "5c286b0c0000000006017ebb",
+        "publish_time": "10-11",
+        "liked": 1454,
+        "collected": 423,
+        "comments": 56,
+        "shared": 170,
+        "viral_score": 2492.2,
+        "collect_like_ratio": 0.29,
+        "comment_like_ratio": 0.039,
+        "niche_hits": [
+          "变装"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6acb257f0000000018018d79?xsec_token=AB-BV0NOKhzk8Iu65fcOOY1NTPH2Ki0RAxV9_wKur5qv4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6a3bc6d200000000170086a7",
+        "xsec_token": "ABAPYA7OiG7-ABRHpVfXap9JmJQsLLqiLdaLsXeT2xCoM=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "本菇解锁换装拍照 等人来领养",
+        "author": "Sowii",
+        "user_id": "69c159f30000000032026477",
+        "publish_time": "06-24",
+        "liked": 1003,
+        "collected": 381,
+        "comments": 128,
+        "shared": 337,
+        "viral_score": 2463.0,
+        "collect_like_ratio": 0.38,
+        "comment_like_ratio": 0.128,
+        "niche_hits": [
+          "换装"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6a3bc6d200000000170086a7?xsec_token=ABAPYA7OiG7-ABRHpVfXap9JmJQsLLqiLdaLsXeT2xCoM=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6acb90e20000000018013fda",
+        "xsec_token": "AB-BV0NOKhzk8Iu65fcOOY1DXU5MplJ6aIo-738DTFZPw=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥电风扇换装转场！太好玩了！附教程！",
+        "author": "AI设计师",
+        "user_id": "6a6aa7cd0000000013003800",
+        "publish_time": "10-11",
+        "liked": 1368,
+        "collected": 602,
+        "comments": 16,
+        "shared": 21,
+        "viral_score": 2288.6,
+        "collect_like_ratio": 0.44,
+        "comment_like_ratio": 0.012,
+        "niche_hits": [
+          "换装",
+          "转场",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6acb90e20000000018013fda?xsec_token=AB-BV0NOKhzk8Iu65fcOOY1DXU5MplJ6aIo-738DTFZPw=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6a6c87ad000000000801299d",
+        "xsec_token": "ABAYqkQDkNtCoJin1a8Epjc_nkkUL0EoD4tUEqcm61AtI=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "关于我AI了个穿搭工作台🤫",
+        "author": "闪搭Star",
+        "user_id": "6177b48b0000000002024246",
+        "publish_time": "08-01",
+        "liked": 476,
+        "collected": 352,
+        "comments": 287,
+        "shared": 231,
+        "viral_score": 2102.1,
+        "collect_like_ratio": 0.74,
+        "comment_like_ratio": 0.603,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6a6c87ad000000000801299d?xsec_token=ABAYqkQDkNtCoJin1a8Epjc_nkkUL0EoD4tUEqcm61AtI=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ae55e1d0000000006032ef1",
+        "xsec_token": "ABWKwmZSQZ_hMbVJEE_L7gywDKzuTc14l0_uNtYHaXsQU=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai冬季穿搭来了！",
+        "author": "DD-拾光葵",
+        "user_id": "5afd901a6b58b75b03df8f47",
+        "publish_time": "昨天 18:40",
+        "liked": 692,
+        "collected": 484,
+        "comments": 16,
+        "shared": 53,
+        "viral_score": 2031.8,
+        "collect_like_ratio": 0.7,
+        "comment_like_ratio": 0.023,
+        "niche_hits": [
+          "穿搭",
+          "冬",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae55e1d0000000006032ef1?xsec_token=ABWKwmZSQZ_hMbVJEE_L7gywDKzuTc14l0_uNtYHaXsQU=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ae47665000000001202f89c",
+        "xsec_token": "ABrTvnTZBFxi6iepJ4ccu60JIWRzMwtQfnfGTkGhbdt74=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "ins 同款滚筒转场，转出来的ootd",
+        "author": "EN煦",
+        "user_id": "667b6b95000000001b018183",
+        "publish_time": "10-30",
+        "liked": 713,
+        "collected": 610,
+        "comments": 27,
+        "shared": 206,
+        "viral_score": 2005.3,
+        "collect_like_ratio": 0.86,
+        "comment_like_ratio": 0.038,
+        "niche_hits": [
+          "ootd",
+          "转场"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae47665000000001202f89c?xsec_token=ABrTvnTZBFxi6iepJ4ccu60JIWRzMwtQfnfGTkGhbdt74=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b129bc3000000001203fb96",
+        "xsec_token": "ABlpNtkI9rGjFselc_TVFZWQ5I7ghXjiCdfMSpFdIK4Vg=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": true,
+        "title": "不下雪？我自己造了一个冬天❄️",
+        "author": "卡卡",
+        "user_id": "6837120d000000001e03a8a8",
+        "publish_time": "12-04",
+        "liked": 831,
+        "collected": 325,
+        "comments": 29,
+        "shared": 47,
+        "viral_score": 1948.2,
+        "collect_like_ratio": 0.39,
+        "comment_like_ratio": 0.035,
+        "niche_hits": [
+          "冬"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b129bc3000000001203fb96?xsec_token=ABlpNtkI9rGjFselc_TVFZWQ5I7ghXjiCdfMSpFdIK4Vg=&xsec_source=pc_feed"
+      }
+    ],
+    "top_normals": [
+      {
+        "feed_id": "6ae6c7d3000000000602ea70",
+        "xsec_token": "ABiWJE9xFWHU1JPZhR7WWojpskMwI2mF_VVhl0KuYIQzU=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "冬季的第一场雪❄️",
+        "author": "玉米粒AIGC",
+        "user_id": "5dc5602c0000000001008614",
+        "publish_time": "11-01",
+        "liked": 7787,
+        "collected": 2467,
+        "comments": 95,
+        "shared": 884,
+        "viral_score": 13069.5,
+        "collect_like_ratio": 0.32,
+        "comment_like_ratio": 0.012,
+        "niche_hits": [
+          "冬",
+          "ai",
+          "aigc"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae6c7d3000000000602ea70?xsec_token=ABiWJE9xFWHU1JPZhR7WWojpskMwI2mF_VVhl0KuYIQzU=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6afacd7a000000001603de0a",
+        "xsec_token": "AB2-Zx4pw_3zXllBUw5gCUfx2ZW7En1xS67TS0Cyfl8a4=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai现代甜妹穿搭提示词来了！",
+        "author": "DD-拾光葵",
+        "user_id": "5afd901a6b58b75b03df8f47",
+        "publish_time": "昨天 18:40",
+        "liked": 3593,
+        "collected": 2033,
+        "comments": 189,
+        "shared": 222,
+        "viral_score": 7311.3,
+        "collect_like_ratio": 0.57,
+        "comment_like_ratio": 0.053,
+        "niche_hits": [
+          "穿搭",
+          "ai",
+          "提示词"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 提示词"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6afacd7a000000001603de0a?xsec_token=AB2-Zx4pw_3zXllBUw5gCUfx2ZW7En1xS67TS0Cyfl8a4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6aca09a60000000018018586",
+        "xsec_token": "ABLwcBgc-ONa-bhAb-y3qR3zhRb9o-yyf9Q2p-sBs-NgU=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai现代女生穿搭提示词来了！",
+        "author": "DD-拾光葵",
+        "user_id": "5afd901a6b58b75b03df8f47",
+        "publish_time": "10-10",
+        "liked": 1846,
+        "collected": 1294,
+        "comments": 56,
+        "shared": 97,
+        "viral_score": 3972.2,
+        "collect_like_ratio": 0.7,
+        "comment_like_ratio": 0.03,
+        "niche_hits": [
+          "穿搭",
+          "ai",
+          "提示词"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 提示词"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6aca09a60000000018018586?xsec_token=ABLwcBgc-ONa-bhAb-y3qR3zhRb9o-yyf9Q2p-sBs-NgU=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6aeea42e000000000e036bd9",
+        "xsec_token": "AB5V-HV2Ka20k5jIia_16VPpVan386bj-eCsDZ8UGzO30=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "那个冬天",
+        "author": "斐不高冷_Faye",
+        "user_id": "5fd0b2d1000000000100751e",
+        "publish_time": "11-10",
+        "liked": 1854,
+        "collected": 589,
+        "comments": 51,
+        "shared": 267,
+        "viral_score": 3286.7,
+        "collect_like_ratio": 0.32,
+        "comment_like_ratio": 0.028,
+        "niche_hits": [
+          "冬"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6aeea42e000000000e036bd9?xsec_token=AB5V-HV2Ka20k5jIia_16VPpVan386bj-eCsDZ8UGzO30=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6af43fb9000000002b0055c6",
+        "xsec_token": "ABj_yq2KRVvl1druMtr_DFWDk8Fzt9ViqR46hZElg2UTQ=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "AI漫剧男主穿搭｜5种风格直接照着生成",
+        "author": "摸鱼小锦鲤",
+        "user_id": "6a33991a000000000f038800",
+        "publish_time": "11-11",
+        "liked": 1322,
+        "collected": 888,
+        "comments": 169,
+        "shared": 134,
+        "viral_score": 3228.9,
+        "collect_like_ratio": 0.67,
+        "comment_like_ratio": 0.128,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 提示词"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6af43fb9000000002b0055c6?xsec_token=ABj_yq2KRVvl1druMtr_DFWDk8Fzt9ViqR46hZElg2UTQ=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ac3a985000000000100a668",
+        "xsec_token": "ABr2gRFfPP5aN4UdZcfwzy4jIiqVqxKdHNuCK-oTQ2p9I=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "女user的衣柜（秋冬带图版）",
+        "author": "敏感肌",
+        "user_id": "61e678030000000010004e75",
+        "publish_time": "10-11",
+        "liked": 1387,
+        "collected": 1147,
+        "comments": 61,
+        "shared": 32,
+        "viral_score": 3202.9,
+        "collect_like_ratio": 0.83,
+        "comment_like_ratio": 0.044,
+        "niche_hits": [
+          "冬"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ac3a985000000000100a668?xsec_token=ABr2gRFfPP5aN4UdZcfwzy4jIiqVqxKdHNuCK-oTQ2p9I=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ae31e97000000000e02578f",
+        "xsec_token": "ABd7WlrdqDY_XcftXvSOMshuuUabratSn656xv5XS54yY=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai秋冬服装造型提示词来了！",
+        "author": "DD-拾光葵",
+        "user_id": "5afd901a6b58b75b03df8f47",
+        "publish_time": "10-29",
+        "liked": 1356,
+        "collected": 808,
+        "comments": 28,
+        "shared": 61,
+        "viral_score": 2667.0,
+        "collect_like_ratio": 0.6,
+        "comment_like_ratio": 0.021,
+        "niche_hits": [
+          "冬",
+          "服装",
+          "ai",
+          "提示词"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭",
+          "AI穿搭 提示词"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae31e97000000000e02578f?xsec_token=ABd7WlrdqDY_XcftXvSOMshuuUabratSn656xv5XS54yY=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6a6c87ad000000000801299d",
+        "xsec_token": "ABAYqkQDkNtCoJin1a8Epjc_nkkUL0EoD4tUEqcm61AtI=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "关于我AI了个穿搭工作台🤫",
+        "author": "闪搭Star",
+        "user_id": "6177b48b0000000002024246",
+        "publish_time": "08-01",
+        "liked": 476,
+        "collected": 352,
+        "comments": 287,
+        "shared": 231,
+        "viral_score": 2102.1,
+        "collect_like_ratio": 0.74,
+        "comment_like_ratio": 0.603,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6a6c87ad000000000801299d?xsec_token=ABAYqkQDkNtCoJin1a8Epjc_nkkUL0EoD4tUEqcm61AtI=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ae55e1d0000000006032ef1",
+        "xsec_token": "ABWKwmZSQZ_hMbVJEE_L7gywDKzuTc14l0_uNtYHaXsQU=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai冬季穿搭来了！",
+        "author": "DD-拾光葵",
+        "user_id": "5afd901a6b58b75b03df8f47",
+        "publish_time": "昨天 18:40",
+        "liked": 692,
+        "collected": 484,
+        "comments": 16,
+        "shared": 53,
+        "viral_score": 2031.8,
+        "collect_like_ratio": 0.7,
+        "comment_like_ratio": 0.023,
+        "niche_hits": [
+          "穿搭",
+          "冬",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae55e1d0000000006032ef1?xsec_token=ABWKwmZSQZ_hMbVJEE_L7gywDKzuTc14l0_uNtYHaXsQU=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b129bc3000000001203fb96",
+        "xsec_token": "ABlpNtkI9rGjFselc_TVFZWQ5I7ghXjiCdfMSpFdIK4Vg=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": true,
+        "title": "不下雪？我自己造了一个冬天❄️",
+        "author": "卡卡",
+        "user_id": "6837120d000000001e03a8a8",
+        "publish_time": "12-04",
+        "liked": 831,
+        "collected": 325,
+        "comments": 29,
+        "shared": 47,
+        "viral_score": 1948.2,
+        "collect_like_ratio": 0.39,
+        "comment_like_ratio": 0.035,
+        "niche_hits": [
+          "冬"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI冬日穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b129bc3000000001203fb96?xsec_token=ABlpNtkI9rGjFselc_TVFZWQ5I7ghXjiCdfMSpFdIK4Vg=&xsec_source=pc_feed"
+      }
+    ],
+    "top_videos": [
+      {
+        "feed_id": "6af726e3000000002b0242fb",
+        "xsec_token": "ABN5dl71gSORGt9Pg70Kc2FYdQbydF_VKq2Q6SVc_g20U=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "如何用AI做穿搭博主？【小白0基础教程】",
+        "author": "直男山禾",
+        "user_id": "61fd5b82000000001000aa1d",
+        "publish_time": "11-13",
+        "liked": 11000,
+        "collected": 16000,
+        "comments": 433,
+        "shared": 2530,
+        "viral_score": 39036.5,
+        "collect_like_ratio": 1.45,
+        "comment_like_ratio": 0.039,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6af726e3000000002b0242fb?xsec_token=ABN5dl71gSORGt9Pg70Kc2FYdQbydF_VKq2Q6SVc_g20U=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6abe591c000000001203eea8",
+        "xsec_token": "ABWTSPvlQ5gHhe7uwa_VQOTmWBB8lke-i9oZvb_Yl8vg8=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥风扇创意变装转场！太好玩了！附教程！",
+        "author": "AI创意社",
+        "user_id": "6a0af62f0000000002001404",
+        "publish_time": "10-01",
+        "liked": 10000,
+        "collected": 1785,
+        "comments": 41,
+        "shared": 107,
+        "viral_score": 12794.1,
+        "collect_like_ratio": 0.18,
+        "comment_like_ratio": 0.004,
+        "niche_hits": [
+          "变装",
+          "转场",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6abe591c000000001203eea8?xsec_token=ABWTSPvlQ5gHhe7uwa_VQOTmWBB8lke-i9oZvb_Yl8vg8=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b15252a000000000f03261d",
+        "xsec_token": "ABCcZFk6ckKHRXQez2sLXkphFMNoLt1cWeEzqvI4lvbcc=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": true,
+        "title": "配饰不基础 穿搭也不基础",
+        "author": "方妖金",
+        "user_id": "5f30f96900000000010048dd",
+        "publish_time": "6天前",
+        "liked": 7474,
+        "collected": 1558,
+        "comments": 419,
+        "shared": 63,
+        "viral_score": 10816.1,
+        "collect_like_ratio": 0.21,
+        "comment_like_ratio": 0.056,
+        "niche_hits": [
+          "穿搭"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 视频"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b15252a000000000f03261d?xsec_token=ABCcZFk6ckKHRXQez2sLXkphFMNoLt1cWeEzqvI4lvbcc=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6a97a164000000002502cb77",
+        "xsec_token": "ABkFuxT-HREhivFo6oLE5-S87hjmdF4AlB_5JNNWRPpJ4=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥穿搭创意视频！太好看了！附教程！",
+        "author": "AI设计师",
+        "user_id": "6a6aa7cd0000000013003800",
+        "publish_time": "09-02",
+        "liked": 6316,
+        "collected": 2304,
+        "comments": 25,
+        "shared": 76,
+        "viral_score": 9740.9,
+        "collect_like_ratio": 0.36,
+        "comment_like_ratio": 0.004,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6a97a164000000002502cb77?xsec_token=ABkFuxT-HREhivFo6oLE5-S87hjmdF4AlB_5JNNWRPpJ4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6b1a673c000000002903fa53",
+        "xsec_token": "ABPhhwrZDLUJZRRneJFZKp5dQ7fPl6txasuQ7D-SASEuE=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": true,
+        "title": "AI做车站变装，视频+网站一次性搞定～",
+        "author": "刘量AI",
+        "user_id": "5d19ffa800000000100375a8",
+        "publish_time": "2天前",
+        "liked": 6739,
+        "collected": 150,
+        "comments": 38,
+        "shared": 34,
+        "viral_score": 9592.0,
+        "collect_like_ratio": 0.02,
+        "comment_like_ratio": 0.006,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭 视频",
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6b1a673c000000002903fa53?xsec_token=ABPhhwrZDLUJZRRneJFZKp5dQ7fPl6txasuQ7D-SASEuE=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ad22669000000001402c119",
+        "xsec_token": "ABDeRsN87rYwwdgA94vUHcALBM_CCuxZjpQrcz_itJ-3M=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "电梯变装 | 创意变装新玩法~",
+        "author": "AI日记",
+        "user_id": "5e8bd5bc00000000010069b5",
+        "publish_time": "10-16",
+        "liked": 4691,
+        "collected": 3047,
+        "comments": 80,
+        "shared": 34,
+        "viral_score": 9218.0,
+        "collect_like_ratio": 0.65,
+        "comment_like_ratio": 0.017,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ad22669000000001402c119?xsec_token=ABDeRsN87rYwwdgA94vUHcALBM_CCuxZjpQrcz_itJ-3M=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6affb9dd000000002b02a4d1",
+        "xsec_token": "ABwCvW51VqrpA4I0HWFwLJjcZTmWB_KSK9dAepK-dtVN4=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "创意电梯变装穿搭展示视频制作教程",
+        "author": "Frozen AI",
+        "user_id": "66a0e3db0000000024022525",
+        "publish_time": "11-20",
+        "liked": 5934,
+        "collected": 1338,
+        "comments": 29,
+        "shared": 9,
+        "viral_score": 7895.9,
+        "collect_like_ratio": 0.23,
+        "comment_like_ratio": 0.005,
+        "niche_hits": [
+          "穿搭",
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6affb9dd000000002b02a4d1?xsec_token=ABwCvW51VqrpA4I0HWFwLJjcZTmWB_KSK9dAepK-dtVN4=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ae1e1a3000000002b0032e0",
+        "xsec_token": "ABkfWPVTCp1ayTvW3QrrL7lii43IP0mkTBHLth56z9hmI=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "用AI做个穿搭博主",
+        "author": "普渡众神花",
+        "user_id": "5b25cb11e8ac2b09a3421d97",
+        "publish_time": "10-28",
+        "liked": 2017,
+        "collected": 2577,
+        "comments": 90,
+        "shared": 749,
+        "viral_score": 7198.0,
+        "collect_like_ratio": 1.28,
+        "comment_like_ratio": 0.045,
+        "niche_hits": [
+          "穿搭",
+          "ai"
+        ],
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ae1e1a3000000002b0032e0?xsec_token=ABkfWPVTCp1ayTvW3QrrL7lii43IP0mkTBHLth56z9hmI=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6afbb6c0000000002b01db60",
+        "xsec_token": "ABVQUlMcUm450Am-cPOrrWpXwi8iccAh3aW-cJPOuWNKc=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "如何用AI做服装穿搭？附详细教程🔥",
+        "author": "料到Ai",
+        "user_id": "60d810bc000000002002e0b8",
+        "publish_time": "11-17",
+        "liked": 1964,
+        "collected": 2339,
+        "comments": 179,
+        "shared": 317,
+        "viral_score": 6256.7,
+        "collect_like_ratio": 1.19,
+        "comment_like_ratio": 0.091,
+        "niche_hits": [
+          "穿搭",
+          "服装",
+          "ai"
+        ],
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI穿搭博主"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6afbb6c0000000002b01db60?xsec_token=ABVQUlMcUm450Am-cPOrrWpXwi8iccAh3aW-cJPOuWNKc=&xsec_source=pc_feed"
+      },
+      {
+        "feed_id": "6ac3682000000000150148fe",
+        "xsec_token": "ABr2gRFfPP5aN4UdZcfwzy4pYSvUIHTchs5n8LCmU8Qhw=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "用ai搞定超级有创意的风扇变装（教程）",
+        "author": "洋咩咩",
+        "user_id": "604d701e000000000101c216",
+        "publish_time": "10-05",
+        "liked": 2096,
+        "collected": 2113,
+        "comments": 60,
+        "shared": 575,
+        "viral_score": 6239.2,
+        "collect_like_ratio": 1.01,
+        "comment_like_ratio": 0.029,
+        "niche_hits": [
+          "变装",
+          "ai"
+        ],
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "is_complaint": false,
+        "source_keywords": [
+          "AI变装 穿搭"
+        ],
+        "note_url": "https://www.xiaohongshu.com/explore/6ac3682000000000150148fe?xsec_token=ABr2gRFfPP5aN4UdZcfwzy4pYSvUIHTchs5n8LCmU8Qhw=&xsec_source=pc_feed"
+      }
+    ],
+    "benchmarks_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13",
+    "collected_benchmarks": [
+      {
+        "rank": 1,
+        "feed_id": "6af726e3000000002b0242fb",
+        "xsec_token": "ABN5dl71gSORGt9Pg70Kc2FYdQbydF_VKq2Q6SVc_g20U=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "如何用AI做穿搭博主？【小白0基础教程】",
+        "author": "直男山禾",
+        "publish_time": "11-13",
+        "liked": 11000,
+        "collected": 16000,
+        "comments": 433,
+        "shared": 2530,
+        "collect_like_ratio": 1.45,
+        "viral_score": 39036.5,
+        "hook_archetype": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "teardown": {
+          "structure_summary": "竖屏短视频｜赞 11000 / 藏 16000（藏赞比 1.45）｜纯视觉氛围卡点流（正文极简短，靠多套穿搭循环拉完播）",
+          "audience_demands": [
+            "评论区追问「用什么模型/怎么动起来」（可在正文拆解首尾帧锁脸步骤，严禁贴带积分软件截图）"
+          ],
+          "imitate_keep": "1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+          "modify_upgrade": "主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率",
+          "top_sample_comments": [
+            "抄作业的同学直接粉丝群自取",
+            "天呐  以后真的还能看到真实的测评么…",
+            "但即梦很贵啊",
+            "这个太真实了，不过系统识别不出来吗？不是说AI生成的都得标记吗"
+          ]
+        },
+        "tags": [
+          "AI玩家",
+          "AI跟练玩家",
+          "穿搭经验howto",
+          "穿搭博主",
+          "TECHIRL",
+          "Demo",
+          "AI搞事业howto"
+        ],
+        "desc": "如何用AI做一个穿搭博主，今天这个视频手把手教你用国产image2.5模型，完成整个工作流\n不管你是不想露脸做自媒体的新手，还是想做商品图的电商卖家\n这条视频都能帮到你！\n看完记得评论区交作业，你的作品\n#AI玩家[话题]# #AI跟练玩家[话题]# #穿搭经验howto[话题]# #穿搭博主[话题]# #TECHIRL[话题]# #Demo[话题]# #AI搞事业howto[话题]#",
+        "total_images_in_note": 1,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\01_video_6af726e3000000002b0242fb_如何用AI做穿搭博主？【小白0基础教程】\\img_01.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\01_video_6af726e3000000002b0242fb_如何用AI做穿搭博主？【小白0基础教程】\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\01_video_6af726e3000000002b0242fb_如何用AI做穿搭博主？【小白0基础教程】",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\01_video_6af726e3000000002b0242fb_如何用AI做穿搭博主？【小白0基础教程】\\note.md",
+        "comments_captured": 20,
+        "note_url": "https://www.xiaohongshu.com/explore/6af726e3000000002b0242fb?xsec_token=ABN5dl71gSORGt9Pg70Kc2FYdQbydF_VKq2Q6SVc_g20U=&xsec_source=pc_feed"
+      },
+      {
+        "rank": 2,
+        "feed_id": "6b15252a000000000f03261d",
+        "xsec_token": "ABCcZFk6ckKHRXQez2sLXkphFMNoLt1cWeEzqvI4lvbcc=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": true,
+        "title": "配饰不基础 穿搭也不基础",
+        "author": "方妖金",
+        "publish_time": "6天前",
+        "liked": 7474,
+        "collected": 1558,
+        "comments": 419,
+        "shared": 63,
+        "collect_like_ratio": 0.21,
+        "viral_score": 10816.1,
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "teardown": {
+          "structure_summary": "竖屏短视频｜赞 7474 / 藏 1558（藏赞比 0.21）｜纯视觉氛围卡点流（正文极简短，靠多套穿搭循环拉完播）",
+          "audience_demands": [
+            "穿搭选款本身审美极吸睛（观众把 AI 女主当真穿搭博主求同款，需保持满屏无外框原生感）"
+          ],
+          "imitate_keep": "1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+          "modify_upgrade": "主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率",
+          "top_sample_comments": [
+            "我觉得方方其实不太会穿搭 只是脸好看",
+            "我觉得三个都是方方好看。",
+            "我觉得这三套都是金金更好看些",
+            "你俩很了解对方吗？"
+          ]
+        },
+        "tags": [
+          "闺蜜日常",
+          "穿搭挑战",
+          "把照片交给AI",
+          "配饰分享"
+        ],
+        "desc": "#闺蜜日常[话题]# #穿搭挑战[话题]# #把照片交给AI[话题]# #配饰分享[话题]#",
+        "total_images_in_note": 1,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\02_video_6b15252a000000000f03261d_配饰不基础 穿搭也不基础\\img_01.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\02_video_6b15252a000000000f03261d_配饰不基础 穿搭也不基础\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\02_video_6b15252a000000000f03261d_配饰不基础 穿搭也不基础",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\02_video_6b15252a000000000f03261d_配饰不基础 穿搭也不基础\\note.md",
+        "comments_captured": 20,
+        "note_url": "https://www.xiaohongshu.com/explore/6b15252a000000000f03261d?xsec_token=ABCcZFk6ckKHRXQez2sLXkphFMNoLt1cWeEzqvI4lvbcc=&xsec_source=pc_feed"
+      },
+      {
+        "rank": 3,
+        "feed_id": "6ae6c7d3000000000602ea70",
+        "xsec_token": "ABiWJE9xFWHU1JPZhR7WWojpskMwI2mF_VVhl0KuYIQzU=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "冬季的第一场雪❄️",
+        "author": "玉米粒AIGC",
+        "publish_time": "11-01",
+        "liked": 7787,
+        "collected": 2467,
+        "comments": 95,
+        "shared": 884,
+        "collect_like_ratio": 0.32,
+        "viral_score": 13069.5,
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "teardown": {
+          "structure_summary": "7 页多图画册｜赞 7787 / 藏 2467（藏赞比 0.32）｜高颜值多套 OOTD 街拍合集",
+          "audience_demands": [
+            "穿搭选款本身审美极吸睛（观众把 AI 女主当真穿搭博主求同款，需保持满屏无外框原生感）"
+          ],
+          "imitate_keep": "模仿其首图高点击封面排版与 7 页高颜值冬日街拍视觉节奏",
+          "modify_upgrade": "替换为「苏苏(xhsface0007)」同脸连穿 4 套未撞款冬装 + 同脸同衣去塑料控制变量对比页（零软件UI截图，纯C端词卡收尾）",
+          "top_sample_comments": [
+            "户外时间并不长，我之前纽约出差时候。确实上班的很多女性穿皮鞋。",
+            "为啥存了都有水印啊[哭惹R][哭惹R][哭惹R]",
+            "报告博主！看到好多人搬运你！！",
+            "2和3可以发我做屏保吗[飞吻R]"
+          ]
+        },
+        "tags": [
+          "审美积累",
+          "midjourney",
+          "初雪",
+          "穿搭灵感",
+          "街拍",
+          "ai",
+          "时尚",
+          "灵感",
+          "氛围感",
+          "雪天氛围感"
+        ],
+        "desc": "初雪未必要两个人过\n#审美积累[话题]# #midjourney[话题]# #初雪[话题]# #穿搭灵感[话题]# #街拍[话题]# #ai[话题]# #时尚[话题]# #灵感[话题]# #氛围感[话题]# #雪天氛围感[话题]#\n\t\nAIGC CREATIVE BY @玉米粒AIGC\n注：AI虚假演绎，非真实人物/服装/道具拍摄！仅供大家娱乐，不可转载！搬运！商用！",
+        "total_images_in_note": 7,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\03_normal_6ae6c7d3000000000602ea70_冬季的第一场雪❄️\\img_01.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\03_normal_6ae6c7d3000000000602ea70_冬季的第一场雪❄️\\img_02.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\03_normal_6ae6c7d3000000000602ea70_冬季的第一场雪❄️\\img_03.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\03_normal_6ae6c7d3000000000602ea70_冬季的第一场雪❄️\\img_04.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\03_normal_6ae6c7d3000000000602ea70_冬季的第一场雪❄️\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\03_normal_6ae6c7d3000000000602ea70_冬季的第一场雪❄️",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\03_normal_6ae6c7d3000000000602ea70_冬季的第一场雪❄️\\note.md",
+        "comments_captured": 20,
+        "note_url": "https://www.xiaohongshu.com/explore/6ae6c7d3000000000602ea70?xsec_token=ABiWJE9xFWHU1JPZhR7WWojpskMwI2mF_VVhl0KuYIQzU=&xsec_source=pc_feed"
+      },
+      {
+        "rank": 4,
+        "feed_id": "6abe591c000000001203eea8",
+        "xsec_token": "ABWTSPvlQ5gHhe7uwa_VQOTmWBB8lke-i9oZvb_Yl8vg8=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥风扇创意变装转场！太好玩了！附教程！",
+        "author": "AI创意社",
+        "publish_time": "10-01",
+        "liked": 10000,
+        "collected": 1785,
+        "comments": 41,
+        "shared": 107,
+        "collect_like_ratio": 0.18,
+        "viral_score": 12794.1,
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "teardown": {
+          "structure_summary": "竖屏短视频｜赞 10000 / 藏 1785（藏赞比 0.18）｜纯视觉氛围卡点流（正文极简短，靠多套穿搭循环拉完播）",
+          "audience_demands": [
+            "评论区追问「用什么模型/怎么动起来」（可在正文拆解首尾帧锁脸步骤，严禁贴带积分软件截图）",
+            "穿搭选款本身审美极吸睛（观众把 AI 女主当真穿搭博主求同款，需保持满屏无外框原生感）"
+          ],
+          "imitate_keep": "1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+          "modify_upgrade": "主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率",
+          "top_sample_comments": [
+            "什么工具[派对R]好好看啊",
+            "私截致歉，原谅我，无恶意（有人看懂了吗[doge][doge]）",
+            "这个脚那么长[捂脸R]",
+            "小云雀吗？我去试试[偷笑R]"
+          ]
+        },
+        "tags": [
+          "好视频扶持计划",
+          "howto玩坏AI",
+          "howto用AI手搓APP",
+          "howto解锁创意剪辑",
+          "AI进化生活howto",
+          "一种很新的转场方式",
+          "变身就得来点与众不同的",
+          "换装",
+          "一秒变身二次元",
+          "转场天花板"
+        ],
+        "desc": "爆火的创意换装视频来咯！小YUN雀\\深度视频🉑出！希望大家喜欢！#好视频扶持计划[话题]# #howto玩坏AI[话题]# #howto用AI手搓APP[话题]# #howto解锁创意剪辑[话题]# #AI进化生活howto[话题]# #一种很新的转场方式[话题]# #变身就得来点与众不同的[话题]# #换装[话题]# #一秒变身二次元[话题]# #转场天花板[话题]#",
+        "total_images_in_note": 1,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\04_video_6abe591c000000001203eea8_🔥风扇创意变装转场！太好玩了！附教程！\\img_01.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\04_video_6abe591c000000001203eea8_🔥风扇创意变装转场！太好玩了！附教程！\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\04_video_6abe591c000000001203eea8_🔥风扇创意变装转场！太好玩了！附教程！",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\04_video_6abe591c000000001203eea8_🔥风扇创意变装转场！太好玩了！附教程！\\note.md",
+        "comments_captured": 20,
+        "note_url": "https://www.xiaohongshu.com/explore/6abe591c000000001203eea8?xsec_token=ABWTSPvlQ5gHhe7uwa_VQOTmWBB8lke-i9oZvb_Yl8vg8=&xsec_source=pc_feed"
+      },
+      {
+        "rank": 5,
+        "feed_id": "6afacd7a000000001603de0a",
+        "xsec_token": "AB2-Zx4pw_3zXllBUw5gCUfx2ZW7En1xS67TS0Cyfl8a4=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "Ai现代甜妹穿搭提示词来了！",
+        "author": "DD-拾光葵",
+        "publish_time": "昨天 18:40",
+        "liked": 3593,
+        "collected": 2033,
+        "comments": 189,
+        "shared": 222,
+        "collect_like_ratio": 0.57,
+        "viral_score": 7311.3,
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "teardown": {
+          "structure_summary": "4 页多图画册｜赞 3593 / 藏 2033（藏赞比 0.57）｜高颜值多套 OOTD 街拍合集",
+          "audience_demands": [
+            "观众被高颜值真人感视觉与快节奏切换吸引（保持前 1.5 秒动态入画 + 13 秒无口播高复播节奏）"
+          ],
+          "imitate_keep": "模仿其首图高点击封面排版与 4 页高颜值冬日街拍视觉节奏",
+          "modify_upgrade": "替换为「苏苏(xhsface0007)」同脸连穿 4 套未撞款冬装 + 同脸同衣去塑料控制变量对比页（零软件UI截图，纯C端词卡收尾）",
+          "top_sample_comments": []
+        },
+        "tags": [
+          "ai漫剧"
+        ],
+        "desc": "#ai漫剧[话题]#",
+        "total_images_in_note": 4,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\05_normal_6afacd7a000000001603de0a_Ai现代甜妹穿搭提示词来了！\\img_01.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\05_normal_6afacd7a000000001603de0a_Ai现代甜妹穿搭提示词来了！\\img_02.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\05_normal_6afacd7a000000001603de0a_Ai现代甜妹穿搭提示词来了！\\img_03.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\05_normal_6afacd7a000000001603de0a_Ai现代甜妹穿搭提示词来了！\\img_04.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\05_normal_6afacd7a000000001603de0a_Ai现代甜妹穿搭提示词来了！\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\05_normal_6afacd7a000000001603de0a_Ai现代甜妹穿搭提示词来了！",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\05_normal_6afacd7a000000001603de0a_Ai现代甜妹穿搭提示词来了！\\note.md",
+        "comments_captured": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/6afacd7a000000001603de0a?xsec_token=AB2-Zx4pw_3zXllBUw5gCUfx2ZW7En1xS67TS0Cyfl8a4=&xsec_source=pc_feed"
+      },
+      {
+        "rank": 6,
+        "feed_id": "6a97a164000000002502cb77",
+        "xsec_token": "ABkFuxT-HREhivFo6oLE5-S87hjmdF4AlB_5JNNWRPpJ4=",
+        "note_type": "video",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "🔥穿搭创意视频！太好看了！附教程！",
+        "author": "AI设计师",
+        "publish_time": "09-02",
+        "liked": 6316,
+        "collected": 2304,
+        "comments": 25,
+        "shared": 76,
+        "collect_like_ratio": 0.36,
+        "viral_score": 9740.9,
+        "hook_archetype": "干货喂饭钩子（痛点效果展示 + 明确承诺附详细提示词，极高藏赞比）",
+        "teardown": {
+          "structure_summary": "竖屏短视频｜赞 6316 / 藏 2304（藏赞比 0.36）｜纯视觉氛围卡点流（正文极简短，靠多套穿搭循环拉完播）",
+          "audience_demands": [
+            "评论区追问「用什么模型/怎么动起来」（可在正文拆解首尾帧锁脸步骤，严禁贴带积分软件截图）",
+            "穿搭选款本身审美极吸睛（观众把 AI 女主当真穿搭博主求同款，需保持满屏无外框原生感）"
+          ],
+          "imitate_keep": "1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+          "modify_upgrade": "主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率",
+          "top_sample_comments": [
+            "什么工具[派对R]",
+            "因为感觉是不知道是那种上身好看的还是上身不好看的，因为那是 AIAI 是完美身材，然后可是我们不是啊，所以呢，所以就会在于在意于那个衣服的上身的样子。",
+            "为什么我每次看到是 AI 的，我就不会买？",
+            "有点像陶陶狗君"
+          ]
+        },
+        "tags": [
+          "howto用好AI",
+          "howto用AI抢救一切",
+          "AIGC",
+          "穿搭视频",
+          "剪辑教程",
+          "创意拍照",
+          "howto穿出玩美主义",
+          "换装",
+          "不同场景穿搭",
+          "AI搞事业howto"
+        ],
+        "desc": "这种穿搭创意视频太有意思了！\n仅需两个步骤可以完成！\n创意来源@陶阿狗君 大佬太赞了！\n#howto用好AI[话题]# #howto用AI抢救一切[话题]# #AIGC[话题]# #穿搭视频[话题]# #剪辑教程[话题]# #创意拍照[话题]# #howto穿出玩美主义[话题]# #换装[话题]# #不同场景穿搭[话题]# #AI搞事业howto[话题]#",
+        "total_images_in_note": 1,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\06_video_6a97a164000000002502cb77_🔥穿搭创意视频！太好看了！附教程！\\img_01.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\06_video_6a97a164000000002502cb77_🔥穿搭创意视频！太好看了！附教程！\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\06_video_6a97a164000000002502cb77_🔥穿搭创意视频！太好看了！附教程！",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\06_video_6a97a164000000002502cb77_🔥穿搭创意视频！太好看了！附教程！\\note.md",
+        "comments_captured": 14,
+        "note_url": "https://www.xiaohongshu.com/explore/6a97a164000000002502cb77?xsec_token=ABkFuxT-HREhivFo6oLE5-S87hjmdF4AlB_5JNNWRPpJ4=&xsec_source=pc_feed"
+      },
+      {
+        "rank": 7,
+        "feed_id": "6b153cca000000001502607d",
+        "xsec_token": "ABCcZFk6ckKHRXQez2sLXkph9hXrV8MK8VzPC6-k2JxiU=",
+        "note_type": "video",
+        "benchmark_track": "native_ootd_template",
+        "is_weekly_fresh": true,
+        "title": "用转场打开我的阿勒泰之旅🐰❄️❤️",
+        "author": "这位小朋友很厉害",
+        "publish_time": "6天前",
+        "liked": 2325,
+        "collected": 1029,
+        "comments": 82,
+        "shared": 318,
+        "collect_like_ratio": 0.44,
+        "viral_score": 4543.0,
+        "hook_archetype": "强视觉爽点钩子（同机位多套冬装高密度丝滑切换，前2秒留存与复播率极高）",
+        "teardown": {
+          "structure_summary": "竖屏短视频｜赞 2325 / 藏 1029（藏赞比 0.44）｜纯视觉氛围卡点流（正文极简短，靠多套穿搭循环拉完播）",
+          "audience_demands": [
+            "穿搭选款本身审美极吸睛（观众把 AI 女主当真穿搭博主求同款，需保持满屏无外框原生感）"
+          ],
+          "imitate_keep": "1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+          "modify_upgrade": "主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率",
+          "top_sample_comments": [
+            "阿勒泰的冬天！3ooo多待了七八天[萌萌哒R][萌萌哒R]",
+            "蹲蹲这套！太萌了",
+            "宝求这一套[哭惹R]可以得到美宝的回复嘛",
+            "我要求每一套链接！"
+          ]
+        },
+        "tags": [
+          "初雪穿搭",
+          "我的阿勒泰",
+          "一种很新的转场方式",
+          "转场",
+          "阿勒泰",
+          "新疆",
+          "穿搭",
+          "一种很新的转场",
+          "旅游转场就这么拍",
+          "旅行转场挑战"
+        ],
+        "desc": "出门旅游记得拍这个超简单的转场☃️\n点一点👉完成本次的初雪穿搭🩵\n#初雪穿搭[话题]# #我的阿勒泰[话题]# #一种很新的转场方式[话题]# #转场[话题]# #阿勒泰[话题]# #新疆[话题]# #穿搭[话题]# #一种很新的转场[话题]# #旅游转场就这么拍[话题]# #旅行转场挑战[话题]#",
+        "total_images_in_note": 1,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\07_video_6b153cca000000001502607d_用转场打开我的阿勒泰之旅🐰❄️❤️\\img_01.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\07_video_6b153cca000000001502607d_用转场打开我的阿勒泰之旅🐰❄️❤️\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\07_video_6b153cca000000001502607d_用转场打开我的阿勒泰之旅🐰❄️❤️",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\07_video_6b153cca000000001502607d_用转场打开我的阿勒泰之旅🐰❄️❤️\\note.md",
+        "comments_captured": 20,
+        "note_url": "https://www.xiaohongshu.com/explore/6b153cca000000001502607d?xsec_token=ABCcZFk6ckKHRXQez2sLXkph9hXrV8MK8VzPC6-k2JxiU=&xsec_source=pc_feed"
+      },
+      {
+        "rank": 8,
+        "feed_id": "6aeea42e000000000e036bd9",
+        "xsec_token": "AB5V-HV2Ka20k5jIia_16VPpVan386bj-eCsDZ8UGzO30=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "那个冬天",
+        "author": "斐不高冷_Faye",
+        "publish_time": "11-10",
+        "liked": 1854,
+        "collected": 589,
+        "comments": 51,
+        "shared": 267,
+        "collect_like_ratio": 0.32,
+        "viral_score": 3286.7,
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "teardown": {
+          "structure_summary": "6 页多图画册｜赞 1854 / 藏 589（藏赞比 0.32）｜高颜值多套 OOTD 街拍合集",
+          "audience_demands": [
+            "穿搭选款本身审美极吸睛（观众把 AI 女主当真穿搭博主求同款，需保持满屏无外框原生感）"
+          ],
+          "imitate_keep": "模仿其首图高点击封面排版与 6 页高颜值冬日街拍视觉节奏",
+          "modify_upgrade": "替换为「苏苏(xhsface0007)」同脸连穿 4 套未撞款冬装 + 同脸同衣去塑料控制变量对比页（零软件UI截图，纯C端词卡收尾）",
+          "top_sample_comments": [
+            "太美了，哈尔滨人对此类穿搭望而却步[笑哭R]",
+            "南方人对下雪的幻想[doge]",
+            "前三张真是绝了",
+            "果然还是金色系饰品吸睛亮眼啊[哇R]"
+          ]
+        },
+        "tags": [
+          "初雪穿搭",
+          "ai",
+          "AGIC"
+        ],
+        "desc": "#初雪穿搭[话题]# #ai[话题]##AGIC[话题]#",
+        "total_images_in_note": 6,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\08_normal_6aeea42e000000000e036bd9_那个冬天\\img_01.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\08_normal_6aeea42e000000000e036bd9_那个冬天\\img_02.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\08_normal_6aeea42e000000000e036bd9_那个冬天\\img_03.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\08_normal_6aeea42e000000000e036bd9_那个冬天\\img_04.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\08_normal_6aeea42e000000000e036bd9_那个冬天\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\08_normal_6aeea42e000000000e036bd9_那个冬天",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\08_normal_6aeea42e000000000e036bd9_那个冬天\\note.md",
+        "comments_captured": 20,
+        "note_url": "https://www.xiaohongshu.com/explore/6aeea42e000000000e036bd9?xsec_token=AB5V-HV2Ka20k5jIia_16VPpVan386bj-eCsDZ8UGzO30=&xsec_source=pc_feed"
+      },
+      {
+        "rank": 9,
+        "feed_id": "6af43fb9000000002b0055c6",
+        "xsec_token": "ABj_yq2KRVvl1druMtr_DFWDk8Fzt9ViqR46hZElg2UTQ=",
+        "note_type": "normal",
+        "benchmark_track": "ai_peer",
+        "is_weekly_fresh": false,
+        "title": "AI漫剧男主穿搭｜5种风格直接照着生成",
+        "author": "摸鱼小锦鲤",
+        "publish_time": "11-11",
+        "liked": 1322,
+        "collected": 888,
+        "comments": 169,
+        "shared": 134,
+        "collect_like_ratio": 0.67,
+        "viral_score": 3228.9,
+        "hook_archetype": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "teardown": {
+          "structure_summary": "5 页多图画册｜赞 1322 / 藏 888（藏赞比 0.67）｜图文内含提示词/对比干货",
+          "audience_demands": [
+            "评论区高频求「具体提示词/指令」（我们改编时直接把锁脸去油光提示词放正文，吃满收藏）",
+            "评论区追问「用什么模型/怎么动起来」（可在正文拆解首尾帧锁脸步骤，严禁贴带积分软件截图）"
+          ],
+          "imitate_keep": "模仿其首图高点击封面排版与 5 页高颜值冬日街拍视觉节奏",
+          "modify_upgrade": "替换为「苏苏(xhsface0007)」同脸连穿 4 套未撞款冬装 + 同脸同衣去塑料控制变量对比页（零软件UI截图，纯C端词卡收尾）",
+          "top_sample_comments": [
+            "用的什么软件老师[笑哭R]求[哭惹R]",
+            "@点点 提取p1提示词",
+            "老师请问这些图可以拿吗？或者用你的提示词生成图片",
+            "@点点 要图1提示词"
+          ]
+        },
+        "tags": [
+          "AI绘画",
+          "AI人物设定",
+          "人物三视图",
+          "人物设定",
+          "人物素材",
+          "AI漫剧",
+          "男主穿搭",
+          "韩系男生",
+          "AI提示词",
+          "角色设定"
+        ],
+        "desc": "🖤每一套都有不一样的少年感，适合不同类型的AI漫剧男主，颜值和穿搭都很在线！\nP1｜慵懒学院风\n浅灰米色针织开衫＋格纹衬衫＋黑色西装裤，温柔又带点清冷气质。\nP2｜暗黑街头风\n黑色连帽卫衣＋机能工装夹克＋破洞阔腿裤，酷帅随性，适合痞帅、冷酷型男主。\nP3｜蓝灰运动风\n蓝灰拼色运动外套＋白色T恤＋束脚运动裤，阳光清爽，少年感满满。\nP4｜商务精英风\n经典黑色西装＋白衬衫＋黑色领带，成熟禁欲，适合高冷总裁、财阀继承人。\nP5｜清冷奶咖风\n浅灰卡其针织开衫＋衬衫叠穿＋黑色直筒裤，温柔干净，很有韩系校园男友感。\n#AI绘画[话题]# #AI人物设定[话题]# #人物三视图[话题]# #人物设定[话题]# #人物素材[话题]# #AI漫剧[话题]# #男主穿搭[话题]# #韩系男生[话题]#  #AI提示词[话题]#  #角色设定[话题]#",
+        "total_images_in_note": 5,
+        "downloaded_images": [
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\09_normal_6af43fb9000000002b0055c6_AI漫剧男主穿搭｜5种风格直接照着生成\\img_01.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\09_normal_6af43fb9000000002b0055c6_AI漫剧男主穿搭｜5种风格直接照着生成\\img_02.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\09_normal_6af43fb9000000002b0055c6_AI漫剧男主穿搭｜5种风格直接照着生成\\img_03.png",
+          "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\09_normal_6af43fb9000000002b0055c6_AI漫剧男主穿搭｜5种风格直接照着生成\\img_04.png"
+        ],
+        "cover_image": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\09_normal_6af43fb9000000002b0055c6_AI漫剧男主穿搭｜5种风格直接照着生成\\img_01.png",
+        "note_dir": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\09_normal_6af43fb9000000002b0055c6_AI漫剧男主穿搭｜5种风格直接照着生成",
+        "note_md": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\09_normal_6af43fb9000000002b0055c6_AI漫剧男主穿搭｜5种风格直接照着生成\\note.md",
+        "comments_captured": 20,
+        "note_url": "https://www.xiaohongshu.com/explore/6af43fb9000000002b0055c6?xsec_token=ABj_yq2KRVvl1druMtr_DFWDk8Fzt9ViqR46hZElg2UTQ=&xsec_source=pc_feed"
+      }
+    ]
+  },
+  "action_plans": [
     {
-      "title": "如何用AI做穿搭博主？【小白0基础教程】",
-      "author": "直男山禾",
-      "likes": 9469,
-      "collects": 13799,
-      "comments": 411,
-      "save_like_ratio": 1.46
+      "priority": 1,
+      "format": "9:16 满屏无框 13s 纯享短视频",
+      "note_type": "video",
+      "benchmark_feed_id": "6af726e3000000002b0242fb",
+      "benchmark_title": "如何用AI做穿搭博主？【小白0基础教程】",
+      "benchmark_author": "直男山禾",
+      "benchmark_url": "https://www.xiaohongshu.com/explore/6af726e3000000002b0242fb?xsec_token=ABN5dl71gSORGt9Pg70Kc2FYdQbydF_VKq2Q6SVc_g20U=&xsec_source=pc_feed",
+      "benchmark_cover": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\01_video_6af726e3000000002b0242fb_如何用AI做穿搭博主？【小白0基础教程】\\img_01.png",
+      "benchmark_stats": "赞 11000 / 藏 16000 / 评 433（藏赞比 1.45）",
+      "benchmark_hook": "低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+      "asset_code": "xhsface0007(苏苏) + WIN-0259 + WIN-0257 + WIN-0254",
+      "item_name": "WIN-0259(象牙白针织衫・棕色吊带迷你连衣裙・黑) / WIN-0257(红色针织衫・白色黑色长裤・包・金色靴) / WIN-0254(象牙白针织开衫・缎面半身裙・黑色靴子)",
+      "bound_douyin_trend": "韩系高级感出片穿搭",
+      "pain_point": "评论区追问「用什么模型/怎么动起来」（可在正文拆解首尾帧锁脸步骤，严禁贴带积分软件截图）",
+      "recommended_title": "0实拍！AI苏苏冬日变装视频附提示词",
+      "backup_title": "0实拍！苏苏的3套冬日氛围感OOTD",
+      "imitate_keep": "1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+      "modify_upgrade": "主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率",
+      "three_fixes": [
+        "【对标拆解】原帖 @直男山禾《如何用AI做穿搭博主？【小白0基础教程】》斩获 11000 赞 / 16000 藏：低门槛反差钩子（真人级穿搭成片前置 + 极简两三步拆解，拉满收藏与完播）",
+        "【1:1 模仿骨架】1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+        "【苏苏微创新改编】主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率；选用未撞款平铺衣：WIN-0259(象牙白针织衫・棕色吊带迷你连衣裙・黑) / WIN-0257(红色针织衫・白色黑色长裤・包・金色靴) / WIN-0254(象牙白针织开衫・缎面半身裙・黑色靴子)"
+      ],
+      "recommended_tags": [
+        "#冬日穿搭",
+        "#AI穿搭",
+        "#虚拟穿搭博主",
+        "#卡点变装",
+        "#韩系高级感出片穿搭",
+        "#好搭的裤子",
+        "#高个子穿搭",
+        "#法式穿搭"
+      ]
     },
     {
-      "title": "求助！",
-      "author": "kiki",
-      "likes": 4517,
-      "collects": 4691,
-      "comments": 581,
-      "save_like_ratio": 1.04
+      "priority": 2,
+      "format": "9:16 满屏无框 13s 纯享短视频",
+      "note_type": "video",
+      "benchmark_feed_id": "6b15252a000000000f03261d",
+      "benchmark_title": "配饰不基础 穿搭也不基础",
+      "benchmark_author": "方妖金",
+      "benchmark_url": "https://www.xiaohongshu.com/explore/6b15252a000000000f03261d?xsec_token=ABCcZFk6ckKHRXQez2sLXkphFMNoLt1cWeEzqvI4lvbcc=&xsec_source=pc_feed",
+      "benchmark_cover": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\02_video_6b15252a000000000f03261d_配饰不基础 穿搭也不基础\\img_01.png",
+      "benchmark_stats": "赞 7474 / 藏 1558 / 评 419（藏赞比 0.21）",
+      "benchmark_hook": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+      "asset_code": "xhsface0007(苏苏) + WIN-0253 + WIN-0252 + WIN-0251",
+      "item_name": "WIN-0253(灰色大衣・黑色针织衫・迷你半身裙・连) / WIN-0252(藏青色针织衫・灰色半身裙・黑色靴子・) / WIN-0251(黑色中长连衣裙・浅口单鞋・项链)",
+      "bound_douyin_trend": "穿了和穿搭是两回事",
+      "pain_point": "穿搭选款本身审美极吸睛（观众把 AI 女主当真穿搭博主求同款，需保持满屏无外框原生感）",
+      "recommended_title": "0实拍！用AI拍出超真实冬日3套OOTD",
+      "backup_title": "0实拍！苏苏的3套冬日氛围感OOTD",
+      "imitate_keep": "1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+      "modify_upgrade": "主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率",
+      "three_fixes": [
+        "【对标拆解】原帖 @方妖金《配饰不基础 穿搭也不基础》斩获 7474 赞 / 1558 藏：高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "【1:1 模仿骨架】1:1 模仿其满屏竖屏首帧构图、高反差标题句式与卡鼓点快切多套穿搭的镜头密度",
+        "【苏苏微创新改编】主角替换为固定清冷短发女主「苏苏(xhsface0007)」+ 本号未发过的 3 套当季平铺冬装，并把原帖未公开的「首尾帧锁脸+雾面去油光」英文提示词直接放进正文提升收藏率；选用未撞款平铺衣：WIN-0253(灰色大衣・黑色针织衫・迷你半身裙・连) / WIN-0252(藏青色针织衫・灰色半身裙・黑色靴子・) / WIN-0251(黑色中长连衣裙・浅口单鞋・项链)"
+      ],
+      "recommended_tags": [
+        "#冬日穿搭",
+        "#AI穿搭",
+        "#虚拟穿搭博主",
+        "#卡点变装",
+        "#穿了和穿搭是两回事",
+        "#好搭的裤子",
+        "#高个子穿搭",
+        "#法式穿搭"
+      ]
     },
     {
-      "title": "你们要的ai动图",
-      "author": "Zeros",
-      "likes": 1944,
-      "collects": 1240,
-      "comments": 1165,
-      "save_like_ratio": 0.64
-    },
-    {
-      "title": "ai女装带货保姆级教程！",
-      "author": "Zeros",
-      "likes": 4204,
-      "collects": 3787,
-      "comments": 297,
-      "save_like_ratio": 0.9
-    },
-    {
-      "title": "女装Ai带货 | 多动作服装画面真实展示教程",
-      "author": "彩怡电商",
-      "likes": 2600,
-      "collects": 2100,
-      "comments": 566,
-      "save_like_ratio": 0.81
-    },
-    {
-      "title": "这几个穿搭博主是ai号吗",
-      "author": "wymiyabi",
-      "likes": 1514,
-      "collects": 320,
-      "comments": 544,
-      "save_like_ratio": 0.21
-    },
-    {
-      "title": "🎨vlog29|一分钟学会用ai做穿搭博主",
-      "author": "做设计的猕猴桃",
-      "likes": 1633,
-      "collects": 1762,
-      "comments": 48,
-      "save_like_ratio": 1.08
-    },
-    {
-      "title": "Ins超火真人娃娃变装教程",
-      "author": "Aomo AI",
-      "likes": 1142,
-      "collects": 1437,
-      "comments": 14,
-      "save_like_ratio": 1.26
+      "priority": 3,
+      "format": "8 页 2K 纯C端高藏干货图文",
+      "note_type": "normal",
+      "benchmark_feed_id": "6af43fb9000000002b0055c6",
+      "benchmark_title": "AI漫剧男主穿搭｜5种风格直接照着生成",
+      "benchmark_author": "摸鱼小锦鲤",
+      "benchmark_url": "https://www.xiaohongshu.com/explore/6af43fb9000000002b0055c6?xsec_token=ABj_yq2KRVvl1druMtr_DFWDk8Fzt9ViqR46hZElg2UTQ=&xsec_source=pc_feed",
+      "benchmark_cover": "C:\\Users\\kewei\\WorkBuddy\\2026-11-03-09-22-42\\reports\\viral_benchmarks\\2026-12-13\\09_normal_6af43fb9000000002b0055c6_AI漫剧男主穿搭｜5种风格直接照着生成\\img_01.png",
+      "benchmark_stats": "赞 1322 / 藏 888 / 评 169（藏赞比 0.67）",
+      "benchmark_hook": "高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+      "asset_code": "xhsface0007(苏苏) + WIN-0249 + WIN-0240 + WIN-0239 + WIN-0238",
+      "item_name": "WIN-0249(灰色针织开衫・黑色乐福鞋・皮质包・银) / WIN-0240(黑色针织衫・夹克・藏青色米色长裤・乐) / WIN-0239(白色衬衫・灰色针织衫・黑色靴子・皮质) / WIN-0238(藏青色大衣・灰色针织衫・衬衫・百褶・)",
+      "bound_douyin_trend": "秋冬女生的年度风格穿搭",
+      "pain_point": "评论区高频求「具体提示词/指令」（我们改编时直接把锁脸去油光提示词放正文，吃满收藏）；评论区追问「用什么模型/怎么动起来」（可在正文拆解首尾帧锁脸步骤，严禁贴带积分软件截图）",
+      "recommended_title": "同一张AI脸穿齐4套冬装！零塑料感实录",
+      "backup_title": "0实拍！苏苏的4套冬日氛围感OOTD",
+      "imitate_keep": "模仿其首图高点击封面排版与 5 页高颜值冬日街拍视觉节奏",
+      "modify_upgrade": "替换为「苏苏(xhsface0007)」同脸连穿 4 套未撞款冬装 + 同脸同衣去塑料控制变量对比页（零软件UI截图，纯C端词卡收尾）",
+      "three_fixes": [
+        "【对标拆解】原帖 @摸鱼小锦鲤《AI漫剧男主穿搭｜5种风格直接照着生成》斩获 1322 赞 / 888 藏：高审美视觉直给钩子（靠首帧高颜值氛围感与原生感穿搭封面直接撬动高点击）",
+        "【1:1 模仿骨架】模仿其首图高点击封面排版与 5 页高颜值冬日街拍视觉节奏",
+        "【苏苏微创新改编】替换为「苏苏(xhsface0007)」同脸连穿 4 套未撞款冬装 + 同脸同衣去塑料控制变量对比页（零软件UI截图，纯C端词卡收尾）；选用未撞款平铺衣：WIN-0249(灰色针织开衫・黑色乐福鞋・皮质包・银) / WIN-0240(黑色针织衫・夹克・藏青色米色长裤・乐) / WIN-0239(白色衬衫・灰色针织衫・黑色靴子・皮质) / WIN-0238(藏青色大衣・灰色针织衫・衬衫・百褶・)"
+      ],
+      "recommended_tags": [
+        "#冬日穿搭",
+        "#AI穿搭",
+        "#虚拟穿搭博主",
+        "#ootd每日穿搭",
+        "#秋冬女生的年度风格穿搭",
+        "#好搭的裤子",
+        "#高个子穿搭",
+        "#法式穿搭"
+      ]
     }
   ]
 }

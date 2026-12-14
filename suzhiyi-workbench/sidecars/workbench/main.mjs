@@ -544,9 +544,9 @@ function getRadarSummary() {
         { tag: '#法式穿搭', views: '44.58亿浏览 · 293.7万参与', fit: '黑丝绒领结烟灰皮草 WIN-0212 / 暖阳街拍' },
       ];
 
-  const rawViral = (niche.ranked_all && niche.ranked_all.length)
-    ? niche.ranked_all
-    : (niche.top_image_notes || []);
+  const rawViral = (niche.collected_benchmarks && niche.collected_benchmarks.length)
+    ? niche.collected_benchmarks
+    : ((niche.ranked_all && niche.ranked_all.length) ? niche.ranked_all : (niche.top_image_notes || []));
   const topViralNotes = rawViral
     .filter((n) => !n.is_complaint)
     .slice(0, 8)
@@ -557,13 +557,28 @@ function getRadarSummary() {
       collects: n.collected ?? n.collects ?? 0,
       comments: n.comments || 0,
       ratio: n.collect_like_ratio ?? n.save_like_ratio ?? 0,
+      hook: n.hook_archetype || (n.teardown && n.teardown.imitate_keep) || '',
+      url: n.note_url || '',
     }));
 
+  const imitationPlans = (daily.action_plans || []).slice(0, 3).map((p) => ({
+    priority: p.priority || 1,
+    format: p.format || '爆款复刻方案',
+    benchAuthor: p.benchmark_author || '',
+    benchTitle: p.benchmark_title || '',
+    benchStats: p.benchmark_stats || '',
+    newTitle: p.recommended_title || '',
+    assets: p.asset_code || '',
+    keep: p.imitate_keep || (p.three_fixes && p.three_fixes[1]) || '',
+    modify: p.modify_upgrade || (p.three_fixes && p.three_fixes[2]) || '',
+  }));
+
   return {
-    generatedAt: daily.generated_at || niche.generated_at || '2026-12-01 14:05',
+    generatedAt: daily.generated_at || niche.generated_at || '2026-12-11 09:55',
     douyinTrends,
     xhsOfficialTopics,
     topViralNotes,
+    imitationPlans,
   };
 }
 
@@ -854,10 +869,11 @@ app.api('/api/run_script', (data) => {
     jobId,
     kind,
     status: 'running',
-    message: kind === 'sync_xhs' ? '正在通过 Chrome CDP 同步小红书创作者中心 25+ 篇后台数据...' : '正在扫描抖音实时热搜与小红书近 7 天垂类爆款雷达...',
+    message: kind === 'sync_xhs' ? '正在通过 Chrome CDP 同步小红书创作者中心 25+ 篇后台数据...' : '正在按「最多点赞」实抓小红书纯 C 端同行高赞爆款并生成模仿改编方案...',
   });
 
-  const child = spawn(PYTHON_EXE, [scriptPath], { windowsHide: true });
+  const spawnArgs = kind === 'run_radar' ? [scriptPath, '--force-refresh'] : [scriptPath];
+  const child = spawn(PYTHON_EXE, spawnArgs, { windowsHide: true });
   let out = '';
   child.stdout.on('data', (d) => { out += d.toString(); });
   child.stderr.on('data', (d) => { out += d.toString(); });

@@ -1041,17 +1041,19 @@ def get_ai_outputs_gallery():
     for f in files[:60]:
         meta_path = f.with_suffix(".json")
         meta = safe_read_json(meta_path, {}) or {}
-        # Infer costume ID from filename like Workbench_gpt-image-2.6_PTY-0031_1795670192.png
+        # Infer costume ID from filename like Workbench_gpt-image-2.6_PTY-0031_1795670192.png or Workbench_chatgpt-free_XHS-0010_...
         costume_id = meta.get("costumeId") or ""
         if not costume_id:
-            m = re.search(r"gpt-image-2\.6_([A-Za-z0-9-]+)_\d+", f.name)
+            m = re.search(r"(?:gpt-image-2\.6|chatgpt-free)_([A-Za-z0-9-]+)_\d+", f.name)
             if m:
                 costume_id = m.group(1)
         c_obj = costume_map.get(costume_id)
         mtime_str = datetime.fromtimestamp(f.stat().st_mtime).strftime("%m-%d %H:%M")
+        engine = meta.get("engine") or ("chatgpt-free-web" if "chatgpt-free" in f.name.lower() else "gpt-image-2.6")
         out.append({
             "name": f.name,
             "path": str(f),
+            "engine": engine,
             "createdAt": meta.get("createdAt") or mtime_str,
             "faceId": meta.get("faceId") or "xhsface0003",
             "poseId": meta.get("poseId") or "xhs_viral_P001_front",
@@ -1329,7 +1331,8 @@ def get_radar_summary():
 
     # Compatible with both niche_viral_radar.py (ranked_all / top_normals / top_videos) and legacy radar_snapshot.json (top_image_notes)
     raw_viral = (
-        niche.get("ranked_all")
+        niche.get("collected_benchmarks")
+        or niche.get("ranked_all")
         or ((niche.get("top_videos") or [])[:4] + (niche.get("top_normals") or [])[:4])
         or niche.get("top_image_notes")
         or []
@@ -1350,15 +1353,32 @@ def get_radar_summary():
             "collects": collects_val,
             "comments": int(n.get("comments") or 0),
             "ratio": ratio_val,
+            "hook": n.get("hook_archetype") or ((n.get("teardown") or {}).get("imitate_keep") or ""),
+            "url": n.get("note_url") or "",
         })
         if len(top_viral_notes) >= 8:
             break
 
+    imitation_plans = []
+    for p in (daily.get("action_plans") or [])[:3]:
+        imitation_plans.append({
+            "priority": p.get("priority") or 1,
+            "format": p.get("format") or "爆款复刻方案",
+            "benchAuthor": p.get("benchmark_author") or "",
+            "benchTitle": p.get("benchmark_title") or "",
+            "benchStats": p.get("benchmark_stats") or "",
+            "newTitle": p.get("recommended_title") or "",
+            "assets": p.get("asset_code") or "",
+            "keep": p.get("imitate_keep") or ((p.get("three_fixes") or ["", ""])[1] if len(p.get("three_fixes") or []) > 1 else ""),
+            "modify": p.get("modify_upgrade") or ((p.get("three_fixes") or ["", "", ""])[2] if len(p.get("three_fixes") or []) > 2 else ""),
+        })
+
     return {
-        "generatedAt": daily.get("generated_at") or niche.get("generated_at") or "2026-12-01 14:05",
+        "generatedAt": daily.get("generated_at") or niche.get("generated_at") or "2026-12-11 09:55",
         "douyinTrends": douyin_trends,
         "xhsOfficialTopics": xhs_topics,
         "topViralNotes": top_viral_notes,
+        "imitationPlans": imitation_plans,
     }
 
 
